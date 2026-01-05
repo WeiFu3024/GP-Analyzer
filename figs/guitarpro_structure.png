@@ -1,0 +1,14 @@
+// GuitarPro Structure
+digraph {
+	song [label=Song]
+	track [label=Track]
+	measure [label=Measure]
+	voice [label=Voice]
+	beat [label=Beat]
+	note [label=Note]
+	song -> track
+	track -> measure
+	measure -> voice
+	voice -> beat
+	beat -> note
+}

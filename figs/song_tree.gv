@@ -1,0 +1,387 @@
+digraph {
+	Song [label=Song]
+	"Song.versionTuple" [label=versionTuple]
+	Song -> "Song.versionTuple"
+	"Song.versionTuple_list" [label="list[3]"]
+	"Song.versionTuple" -> "Song.versionTuple_list"
+	"Song.clipboard" [label=clipboard]
+	Song -> "Song.clipboard"
+	"Song.title" [label=title]
+	Song -> "Song.title"
+	"Song.subtitle" [label=subtitle]
+	Song -> "Song.subtitle"
+	"Song.artist" [label=artist]
+	Song -> "Song.artist"
+	"Song.album" [label=album]
+	Song -> "Song.album"
+	"Song.words" [label=words]
+	Song -> "Song.words"
+	"Song.music" [label=music]
+	Song -> "Song.music"
+	"Song.copyright" [label=copyright]
+	Song -> "Song.copyright"
+	"Song.tab" [label=tab]
+	Song -> "Song.tab"
+	"Song.instructions" [label=instructions]
+	Song -> "Song.instructions"
+	"Song.notice" [label=notice]
+	Song -> "Song.notice"
+	"Song.notice_list" [label="list[0]"]
+	"Song.notice" -> "Song.notice_list"
+	"Song.lyrics" [label=lyrics]
+	Song -> "Song.lyrics"
+	"Song.lyrics.trackChoice" [label=trackChoice]
+	"Song.lyrics" -> "Song.lyrics.trackChoice"
+	"Song.lyrics.lines" [label=lines]
+	"Song.lyrics" -> "Song.lyrics.lines"
+	"Song.lyrics.lines_list" [label="list[5]"]
+	"Song.lyrics.lines" -> "Song.lyrics.lines_list"
+	"Song.lyrics.lines_list.startingMeasure" [label=startingMeasure]
+	"Song.lyrics.lines_list" -> "Song.lyrics.lines_list.startingMeasure"
+	"Song.lyrics.lines_list.lyrics" [label=lyrics]
+	"Song.lyrics.lines_list" -> "Song.lyrics.lines_list.lyrics"
+	"Song.pageSetup" [label=pageSetup]
+	Song -> "Song.pageSetup"
+	"Song.pageSetup.pageSize" [label=pageSize]
+	"Song.pageSetup" -> "Song.pageSetup.pageSize"
+	"Song.pageSetup.pageSize.x" [label=x]
+	"Song.pageSetup.pageSize" -> "Song.pageSetup.pageSize.x"
+	"Song.pageSetup.pageSize.y" [label=y]
+	"Song.pageSetup.pageSize" -> "Song.pageSetup.pageSize.y"
+	"Song.pageSetup.pageMargin" [label=pageMargin]
+	"Song.pageSetup" -> "Song.pageSetup.pageMargin"
+	"Song.pageSetup.pageMargin.right" [label=right]
+	"Song.pageSetup.pageMargin" -> "Song.pageSetup.pageMargin.right"
+	"Song.pageSetup.pageMargin.top" [label=top]
+	"Song.pageSetup.pageMargin" -> "Song.pageSetup.pageMargin.top"
+	"Song.pageSetup.pageMargin.left" [label=left]
+	"Song.pageSetup.pageMargin" -> "Song.pageSetup.pageMargin.left"
+	"Song.pageSetup.pageMargin.bottom" [label=bottom]
+	"Song.pageSetup.pageMargin" -> "Song.pageSetup.pageMargin.bottom"
+	"Song.pageSetup.scoreSizeProportion" [label=scoreSizeProportion]
+	"Song.pageSetup" -> "Song.pageSetup.scoreSizeProportion"
+	"Song.pageSetup.headerAndFooter" [label=headerAndFooter]
+	"Song.pageSetup" -> "Song.pageSetup.headerAndFooter"
+	"Song.pageSetup.title" [label=title]
+	"Song.pageSetup" -> "Song.pageSetup.title"
+	"Song.pageSetup.subtitle" [label=subtitle]
+	"Song.pageSetup" -> "Song.pageSetup.subtitle"
+	"Song.pageSetup.artist" [label=artist]
+	"Song.pageSetup" -> "Song.pageSetup.artist"
+	"Song.pageSetup.album" [label=album]
+	"Song.pageSetup" -> "Song.pageSetup.album"
+	"Song.pageSetup.words" [label=words]
+	"Song.pageSetup" -> "Song.pageSetup.words"
+	"Song.pageSetup.music" [label=music]
+	"Song.pageSetup" -> "Song.pageSetup.music"
+	"Song.pageSetup.wordsAndMusic" [label=wordsAndMusic]
+	"Song.pageSetup" -> "Song.pageSetup.wordsAndMusic"
+	"Song.pageSetup.copyright" [label=copyright]
+	"Song.pageSetup" -> "Song.pageSetup.copyright"
+	"Song.pageSetup.pageNumber" [label=pageNumber]
+	"Song.pageSetup" -> "Song.pageSetup.pageNumber"
+	"Song.tempoName" [label=tempoName]
+	Song -> "Song.tempoName"
+	"Song.tempo" [label=tempo]
+	Song -> "Song.tempo"
+	"Song.hideTempo" [label=hideTempo]
+	Song -> "Song.hideTempo"
+	"Song.key" [label=key]
+	Song -> "Song.key"
+	"Song.key._value_" [label=_value_]
+	"Song.key" -> "Song.key._value_"
+	"Song.key._value__list" [label="list[2]"]
+	"Song.key._value_" -> "Song.key._value__list"
+	"Song.key._name_" [label=_name_]
+	"Song.key" -> "Song.key._name_"
+	"Song.key.__objclass__" [label=__objclass__]
+	"Song.key" -> "Song.key.__objclass__"
+	"Song.measureHeaders" [label=measureHeaders]
+	Song -> "Song.measureHeaders"
+	"Song.measureHeaders_list" [label="list[180]"]
+	"Song.measureHeaders" -> "Song.measureHeaders_list"
+	"Song.measureHeaders_list.number" [label=number]
+	"Song.measureHeaders_list" -> "Song.measureHeaders_list.number"
+	"Song.measureHeaders_list.start" [label=start]
+	"Song.measureHeaders_list" -> "Song.measureHeaders_list.start"
+	"Song.measureHeaders_list.hasDoubleBar" [label=hasDoubleBar]
+	"Song.measureHeaders_list" -> "Song.measureHeaders_list.hasDoubleBar"
+	"Song.measureHeaders_list.keySignature" [label=keySignature]
+	"Song.measureHeaders_list" -> "Song.measureHeaders_list.keySignature"
+	"Song.measureHeaders_list.timeSignature" [label=timeSignature]
+	"Song.measureHeaders_list" -> "Song.measureHeaders_list.timeSignature"
+	"Song.measureHeaders_list.timeSignature.numerator" [label=numerator]
+	"Song.measureHeaders_list.timeSignature" -> "Song.measureHeaders_list.timeSignature.numerator"
+	"Song.measureHeaders_list.timeSignature.denominator" [label=denominator]
+	"Song.measureHeaders_list.timeSignature" -> "Song.measureHeaders_list.timeSignature.denominator"
+	"Song.measureHeaders_list.timeSignature.denominator.value" [label=value]
+	"Song.measureHeaders_list.timeSignature.denominator" -> "Song.measureHeaders_list.timeSignature.denominator.value"
+	"Song.measureHeaders_list.timeSignature.denominator.isDotted" [label=isDotted]
+	"Song.measureHeaders_list.timeSignature.denominator" -> "Song.measureHeaders_list.timeSignature.denominator.isDotted"
+	"Song.measureHeaders_list.timeSignature.denominator.tuplet" [label=tuplet]
+	"Song.measureHeaders_list.timeSignature.denominator" -> "Song.measureHeaders_list.timeSignature.denominator.tuplet"
+	"Song.measureHeaders_list.timeSignature.denominator.tuplet.enters" [label=enters]
+	"Song.measureHeaders_list.timeSignature.denominator.tuplet" -> "Song.measureHeaders_list.timeSignature.denominator.tuplet.enters"
+	"Song.measureHeaders_list.timeSignature.denominator.tuplet.times" [label=times]
+	"Song.measureHeaders_list.timeSignature.denominator.tuplet" -> "Song.measureHeaders_list.timeSignature.denominator.tuplet.times"
+	"Song.measureHeaders_list.timeSignature.beams" [label=beams]
+	"Song.measureHeaders_list.timeSignature" -> "Song.measureHeaders_list.timeSignature.beams"
+	"Song.measureHeaders_list.timeSignature.beams_list" [label="list[4]"]
+	"Song.measureHeaders_list.timeSignature.beams" -> "Song.measureHeaders_list.timeSignature.beams_list"
+	"Song.measureHeaders_list.marker" [label=marker]
+	"Song.measureHeaders_list" -> "Song.measureHeaders_list.marker"
+	"Song.measureHeaders_list.marker.title" [label=title]
+	"Song.measureHeaders_list.marker" -> "Song.measureHeaders_list.marker.title"
+	"Song.measureHeaders_list.marker.color" [label=color]
+	"Song.measureHeaders_list.marker" -> "Song.measureHeaders_list.marker.color"
+	"Song.measureHeaders_list.marker.color.r" [label=r]
+	"Song.measureHeaders_list.marker.color" -> "Song.measureHeaders_list.marker.color.r"
+	"Song.measureHeaders_list.marker.color.g" [label=g]
+	"Song.measureHeaders_list.marker.color" -> "Song.measureHeaders_list.marker.color.g"
+	"Song.measureHeaders_list.marker.color.b" [label=b]
+	"Song.measureHeaders_list.marker.color" -> "Song.measureHeaders_list.marker.color.b"
+	"Song.measureHeaders_list.isRepeatOpen" [label=isRepeatOpen]
+	"Song.measureHeaders_list" -> "Song.measureHeaders_list.isRepeatOpen"
+	"Song.measureHeaders_list.repeatAlternative" [label=repeatAlternative]
+	"Song.measureHeaders_list" -> "Song.measureHeaders_list.repeatAlternative"
+	"Song.measureHeaders_list.repeatClose" [label=repeatClose]
+	"Song.measureHeaders_list" -> "Song.measureHeaders_list.repeatClose"
+	"Song.measureHeaders_list.tripletFeel" [label=tripletFeel]
+	"Song.measureHeaders_list" -> "Song.measureHeaders_list.tripletFeel"
+	"Song.measureHeaders_list.tripletFeel._value_" [label=_value_]
+	"Song.measureHeaders_list.tripletFeel" -> "Song.measureHeaders_list.tripletFeel._value_"
+	"Song.measureHeaders_list.tripletFeel._name_" [label=_name_]
+	"Song.measureHeaders_list.tripletFeel" -> "Song.measureHeaders_list.tripletFeel._name_"
+	"Song.measureHeaders_list.tripletFeel.__objclass__" [label=__objclass__]
+	"Song.measureHeaders_list.tripletFeel" -> "Song.measureHeaders_list.tripletFeel.__objclass__"
+	"Song.measureHeaders_list.direction" [label=direction]
+	"Song.measureHeaders_list" -> "Song.measureHeaders_list.direction"
+	"Song.measureHeaders_list.fromDirection" [label=fromDirection]
+	"Song.measureHeaders_list" -> "Song.measureHeaders_list.fromDirection"
+	"Song.measureHeaders_list.song" [label=song]
+	"Song.measureHeaders_list" -> "Song.measureHeaders_list.song"
+	"Song.measureHeaders_list.repeatGroup" [label=repeatGroup]
+	"Song.measureHeaders_list" -> "Song.measureHeaders_list.repeatGroup"
+	"Song.measureHeaders_list.repeatGroup.measureHeaders" [label=measureHeaders]
+	"Song.measureHeaders_list.repeatGroup" -> "Song.measureHeaders_list.repeatGroup.measureHeaders"
+	"Song.measureHeaders_list.repeatGroup.measureHeaders_list" [label="list[180]"]
+	"Song.measureHeaders_list.repeatGroup.measureHeaders" -> "Song.measureHeaders_list.repeatGroup.measureHeaders_list"
+	"Song.measureHeaders_list.repeatGroup.closings" [label=closings]
+	"Song.measureHeaders_list.repeatGroup" -> "Song.measureHeaders_list.repeatGroup.closings"
+	"Song.measureHeaders_list.repeatGroup.closings_list" [label="list[0]"]
+	"Song.measureHeaders_list.repeatGroup.closings" -> "Song.measureHeaders_list.repeatGroup.closings_list"
+	"Song.measureHeaders_list.repeatGroup.openings" [label=openings]
+	"Song.measureHeaders_list.repeatGroup" -> "Song.measureHeaders_list.repeatGroup.openings"
+	"Song.measureHeaders_list.repeatGroup.openings_list" [label="list[1]"]
+	"Song.measureHeaders_list.repeatGroup.openings" -> "Song.measureHeaders_list.repeatGroup.openings_list"
+	"Song.measureHeaders_list.repeatGroup.isClosed" [label=isClosed]
+	"Song.measureHeaders_list.repeatGroup" -> "Song.measureHeaders_list.repeatGroup.isClosed"
+	"Song.tracks" [label=tracks]
+	Song -> "Song.tracks"
+	"Song.tracks_list" [label="list[6]"]
+	"Song.tracks" -> "Song.tracks_list"
+	"Song.tracks_list.song" [label=song]
+	"Song.tracks_list" -> "Song.tracks_list.song"
+	"Song.tracks_list.number" [label=number]
+	"Song.tracks_list" -> "Song.tracks_list.number"
+	"Song.tracks_list.fretCount" [label=fretCount]
+	"Song.tracks_list" -> "Song.tracks_list.fretCount"
+	"Song.tracks_list.offset" [label=offset]
+	"Song.tracks_list" -> "Song.tracks_list.offset"
+	"Song.tracks_list.isPercussionTrack" [label=isPercussionTrack]
+	"Song.tracks_list" -> "Song.tracks_list.isPercussionTrack"
+	"Song.tracks_list.is12StringedGuitarTrack" [label=is12StringedGuitarTrack]
+	"Song.tracks_list" -> "Song.tracks_list.is12StringedGuitarTrack"
+	"Song.tracks_list.isBanjoTrack" [label=isBanjoTrack]
+	"Song.tracks_list" -> "Song.tracks_list.isBanjoTrack"
+	"Song.tracks_list.isVisible" [label=isVisible]
+	"Song.tracks_list" -> "Song.tracks_list.isVisible"
+	"Song.tracks_list.isSolo" [label=isSolo]
+	"Song.tracks_list" -> "Song.tracks_list.isSolo"
+	"Song.tracks_list.isMute" [label=isMute]
+	"Song.tracks_list" -> "Song.tracks_list.isMute"
+	"Song.tracks_list.indicateTuning" [label=indicateTuning]
+	"Song.tracks_list" -> "Song.tracks_list.indicateTuning"
+	"Song.tracks_list.name" [label=name]
+	"Song.tracks_list" -> "Song.tracks_list.name"
+	"Song.tracks_list.measures" [label=measures]
+	"Song.tracks_list" -> "Song.tracks_list.measures"
+	"Song.tracks_list.measures_list" [label="list[180]"]
+	"Song.tracks_list.measures" -> "Song.tracks_list.measures_list"
+	"Song.tracks_list.measures_list.track" [label=track]
+	"Song.tracks_list.measures_list" -> "Song.tracks_list.measures_list.track"
+	"Song.tracks_list.measures_list.header" [label=header]
+	"Song.tracks_list.measures_list" -> "Song.tracks_list.measures_list.header"
+	"Song.tracks_list.measures_list.clef" [label=clef]
+	"Song.tracks_list.measures_list" -> "Song.tracks_list.measures_list.clef"
+	"Song.tracks_list.measures_list.clef._value_" [label=_value_]
+	"Song.tracks_list.measures_list.clef" -> "Song.tracks_list.measures_list.clef._value_"
+	"Song.tracks_list.measures_list.clef._name_" [label=_name_]
+	"Song.tracks_list.measures_list.clef" -> "Song.tracks_list.measures_list.clef._name_"
+	"Song.tracks_list.measures_list.clef.__objclass__" [label=__objclass__]
+	"Song.tracks_list.measures_list.clef" -> "Song.tracks_list.measures_list.clef.__objclass__"
+	"Song.tracks_list.measures_list.voices" [label=voices]
+	"Song.tracks_list.measures_list" -> "Song.tracks_list.measures_list.voices"
+	"Song.tracks_list.measures_list.voices_list" [label="list[2]"]
+	"Song.tracks_list.measures_list.voices" -> "Song.tracks_list.measures_list.voices_list"
+	"Song.tracks_list.measures_list.voices_list.measure" [label=measure]
+	"Song.tracks_list.measures_list.voices_list" -> "Song.tracks_list.measures_list.voices_list.measure"
+	"Song.tracks_list.measures_list.voices_list.beats" [label=beats]
+	"Song.tracks_list.measures_list.voices_list" -> "Song.tracks_list.measures_list.voices_list.beats"
+	"Song.tracks_list.measures_list.voices_list.beats_list" [label="list[1]"]
+	"Song.tracks_list.measures_list.voices_list.beats" -> "Song.tracks_list.measures_list.voices_list.beats_list"
+	"Song.tracks_list.measures_list.voices_list.beats_list.voice" [label=voice]
+	"Song.tracks_list.measures_list.voices_list.beats_list" -> "Song.tracks_list.measures_list.voices_list.beats_list.voice"
+	"Song.tracks_list.measures_list.voices_list.beats_list.notes" [label=notes]
+	"Song.tracks_list.measures_list.voices_list.beats_list" -> "Song.tracks_list.measures_list.voices_list.beats_list.notes"
+	"Song.tracks_list.measures_list.voices_list.beats_list.notes_list" [label="list[0]"]
+	"Song.tracks_list.measures_list.voices_list.beats_list.notes" -> "Song.tracks_list.measures_list.voices_list.beats_list.notes_list"
+	"Song.tracks_list.measures_list.voices_list.beats_list.duration" [label=duration]
+	"Song.tracks_list.measures_list.voices_list.beats_list" -> "Song.tracks_list.measures_list.voices_list.beats_list.duration"
+	"Song.tracks_list.measures_list.voices_list.beats_list.text" [label=text]
+	"Song.tracks_list.measures_list.voices_list.beats_list" -> "Song.tracks_list.measures_list.voices_list.beats_list.text"
+	"Song.tracks_list.measures_list.voices_list.beats_list.start" [label=start]
+	"Song.tracks_list.measures_list.voices_list.beats_list" -> "Song.tracks_list.measures_list.voices_list.beats_list.start"
+	"Song.tracks_list.measures_list.voices_list.beats_list.effect" [label=effect]
+	"Song.tracks_list.measures_list.voices_list.beats_list" -> "Song.tracks_list.measures_list.voices_list.beats_list.effect"
+	"Song.tracks_list.measures_list.voices_list.beats_list.octave" [label=octave]
+	"Song.tracks_list.measures_list.voices_list.beats_list" -> "Song.tracks_list.measures_list.voices_list.beats_list.octave"
+	"Song.tracks_list.measures_list.voices_list.beats_list.display" [label=display]
+	"Song.tracks_list.measures_list.voices_list.beats_list" -> "Song.tracks_list.measures_list.voices_list.beats_list.display"
+	"Song.tracks_list.measures_list.voices_list.beats_list.status" [label=status]
+	"Song.tracks_list.measures_list.voices_list.beats_list" -> "Song.tracks_list.measures_list.voices_list.beats_list.status"
+	"Song.tracks_list.measures_list.voices_list.direction" [label=direction]
+	"Song.tracks_list.measures_list.voices_list" -> "Song.tracks_list.measures_list.voices_list.direction"
+	"Song.tracks_list.measures_list.voices_list.direction._value_" [label=_value_]
+	"Song.tracks_list.measures_list.voices_list.direction" -> "Song.tracks_list.measures_list.voices_list.direction._value_"
+	"Song.tracks_list.measures_list.voices_list.direction._name_" [label=_name_]
+	"Song.tracks_list.measures_list.voices_list.direction" -> "Song.tracks_list.measures_list.voices_list.direction._name_"
+	"Song.tracks_list.measures_list.voices_list.direction.__objclass__" [label=__objclass__]
+	"Song.tracks_list.measures_list.voices_list.direction" -> "Song.tracks_list.measures_list.voices_list.direction.__objclass__"
+	"Song.tracks_list.measures_list.lineBreak" [label=lineBreak]
+	"Song.tracks_list.measures_list" -> "Song.tracks_list.measures_list.lineBreak"
+	"Song.tracks_list.measures_list.lineBreak._value_" [label=_value_]
+	"Song.tracks_list.measures_list.lineBreak" -> "Song.tracks_list.measures_list.lineBreak._value_"
+	"Song.tracks_list.measures_list.lineBreak._name_" [label=_name_]
+	"Song.tracks_list.measures_list.lineBreak" -> "Song.tracks_list.measures_list.lineBreak._name_"
+	"Song.tracks_list.measures_list.lineBreak.__objclass__" [label=__objclass__]
+	"Song.tracks_list.measures_list.lineBreak" -> "Song.tracks_list.measures_list.lineBreak.__objclass__"
+	"Song.tracks_list.strings" [label=strings]
+	"Song.tracks_list" -> "Song.tracks_list.strings"
+	"Song.tracks_list.strings_list" [label="list[6]"]
+	"Song.tracks_list.strings" -> "Song.tracks_list.strings_list"
+	"Song.tracks_list.strings_list.number" [label=number]
+	"Song.tracks_list.strings_list" -> "Song.tracks_list.strings_list.number"
+	"Song.tracks_list.strings_list.value" [label=value]
+	"Song.tracks_list.strings_list" -> "Song.tracks_list.strings_list.value"
+	"Song.tracks_list.port" [label=port]
+	"Song.tracks_list" -> "Song.tracks_list.port"
+	"Song.tracks_list.channel" [label=channel]
+	"Song.tracks_list" -> "Song.tracks_list.channel"
+	"Song.tracks_list.channel.channel" [label=channel]
+	"Song.tracks_list.channel" -> "Song.tracks_list.channel.channel"
+	"Song.tracks_list.channel.effectChannel" [label=effectChannel]
+	"Song.tracks_list.channel" -> "Song.tracks_list.channel.effectChannel"
+	"Song.tracks_list.channel.instrument" [label=instrument]
+	"Song.tracks_list.channel" -> "Song.tracks_list.channel.instrument"
+	"Song.tracks_list.channel.volume" [label=volume]
+	"Song.tracks_list.channel" -> "Song.tracks_list.channel.volume"
+	"Song.tracks_list.channel.balance" [label=balance]
+	"Song.tracks_list.channel" -> "Song.tracks_list.channel.balance"
+	"Song.tracks_list.channel.chorus" [label=chorus]
+	"Song.tracks_list.channel" -> "Song.tracks_list.channel.chorus"
+	"Song.tracks_list.channel.reverb" [label=reverb]
+	"Song.tracks_list.channel" -> "Song.tracks_list.channel.reverb"
+	"Song.tracks_list.channel.phaser" [label=phaser]
+	"Song.tracks_list.channel" -> "Song.tracks_list.channel.phaser"
+	"Song.tracks_list.channel.tremolo" [label=tremolo]
+	"Song.tracks_list.channel" -> "Song.tracks_list.channel.tremolo"
+	"Song.tracks_list.channel.bank" [label=bank]
+	"Song.tracks_list.channel" -> "Song.tracks_list.channel.bank"
+	"Song.tracks_list.color" [label=color]
+	"Song.tracks_list" -> "Song.tracks_list.color"
+	"Song.tracks_list.color.r" [label=r]
+	"Song.tracks_list.color" -> "Song.tracks_list.color.r"
+	"Song.tracks_list.color.g" [label=g]
+	"Song.tracks_list.color" -> "Song.tracks_list.color.g"
+	"Song.tracks_list.color.b" [label=b]
+	"Song.tracks_list.color" -> "Song.tracks_list.color.b"
+	"Song.tracks_list.settings" [label=settings]
+	"Song.tracks_list" -> "Song.tracks_list.settings"
+	"Song.tracks_list.settings.tablature" [label=tablature]
+	"Song.tracks_list.settings" -> "Song.tracks_list.settings.tablature"
+	"Song.tracks_list.settings.notation" [label=notation]
+	"Song.tracks_list.settings" -> "Song.tracks_list.settings.notation"
+	"Song.tracks_list.settings.diagramsAreBelow" [label=diagramsAreBelow]
+	"Song.tracks_list.settings" -> "Song.tracks_list.settings.diagramsAreBelow"
+	"Song.tracks_list.settings.showRhythm" [label=showRhythm]
+	"Song.tracks_list.settings" -> "Song.tracks_list.settings.showRhythm"
+	"Song.tracks_list.settings.forceHorizontal" [label=forceHorizontal]
+	"Song.tracks_list.settings" -> "Song.tracks_list.settings.forceHorizontal"
+	"Song.tracks_list.settings.forceChannels" [label=forceChannels]
+	"Song.tracks_list.settings" -> "Song.tracks_list.settings.forceChannels"
+	"Song.tracks_list.settings.diagramList" [label=diagramList]
+	"Song.tracks_list.settings" -> "Song.tracks_list.settings.diagramList"
+	"Song.tracks_list.settings.diagramsInScore" [label=diagramsInScore]
+	"Song.tracks_list.settings" -> "Song.tracks_list.settings.diagramsInScore"
+	"Song.tracks_list.settings.autoLetRing" [label=autoLetRing]
+	"Song.tracks_list.settings" -> "Song.tracks_list.settings.autoLetRing"
+	"Song.tracks_list.settings.autoBrush" [label=autoBrush]
+	"Song.tracks_list.settings" -> "Song.tracks_list.settings.autoBrush"
+	"Song.tracks_list.settings.extendRhythmic" [label=extendRhythmic]
+	"Song.tracks_list.settings" -> "Song.tracks_list.settings.extendRhythmic"
+	"Song.tracks_list.useRSE" [label=useRSE]
+	"Song.tracks_list" -> "Song.tracks_list.useRSE"
+	"Song.tracks_list.rse" [label=rse]
+	"Song.tracks_list" -> "Song.tracks_list.rse"
+	"Song.tracks_list.rse.instrument" [label=instrument]
+	"Song.tracks_list.rse" -> "Song.tracks_list.rse.instrument"
+	"Song.tracks_list.rse.instrument.instrument" [label=instrument]
+	"Song.tracks_list.rse.instrument" -> "Song.tracks_list.rse.instrument.instrument"
+	"Song.tracks_list.rse.instrument.unknown" [label=unknown]
+	"Song.tracks_list.rse.instrument" -> "Song.tracks_list.rse.instrument.unknown"
+	"Song.tracks_list.rse.instrument.soundBank" [label=soundBank]
+	"Song.tracks_list.rse.instrument" -> "Song.tracks_list.rse.instrument.soundBank"
+	"Song.tracks_list.rse.instrument.effectNumber" [label=effectNumber]
+	"Song.tracks_list.rse.instrument" -> "Song.tracks_list.rse.instrument.effectNumber"
+	"Song.tracks_list.rse.instrument.effectCategory" [label=effectCategory]
+	"Song.tracks_list.rse.instrument" -> "Song.tracks_list.rse.instrument.effectCategory"
+	"Song.tracks_list.rse.instrument.effect" [label=effect]
+	"Song.tracks_list.rse.instrument" -> "Song.tracks_list.rse.instrument.effect"
+	"Song.tracks_list.rse.equalizer" [label=equalizer]
+	"Song.tracks_list.rse" -> "Song.tracks_list.rse.equalizer"
+	"Song.tracks_list.rse.equalizer.knobs" [label=knobs]
+	"Song.tracks_list.rse.equalizer" -> "Song.tracks_list.rse.equalizer.knobs"
+	"Song.tracks_list.rse.equalizer.knobs_list" [label="list[3]"]
+	"Song.tracks_list.rse.equalizer.knobs" -> "Song.tracks_list.rse.equalizer.knobs_list"
+	"Song.tracks_list.rse.equalizer.gain" [label=gain]
+	"Song.tracks_list.rse.equalizer" -> "Song.tracks_list.rse.equalizer.gain"
+	"Song.tracks_list.rse.humanize" [label=humanize]
+	"Song.tracks_list.rse" -> "Song.tracks_list.rse.humanize"
+	"Song.tracks_list.rse.autoAccentuation" [label=autoAccentuation]
+	"Song.tracks_list.rse" -> "Song.tracks_list.rse.autoAccentuation"
+	"Song.tracks_list.rse.autoAccentuation._value_" [label=_value_]
+	"Song.tracks_list.rse.autoAccentuation" -> "Song.tracks_list.rse.autoAccentuation._value_"
+	"Song.tracks_list.rse.autoAccentuation._name_" [label=_name_]
+	"Song.tracks_list.rse.autoAccentuation" -> "Song.tracks_list.rse.autoAccentuation._name_"
+	"Song.tracks_list.rse.autoAccentuation.__objclass__" [label=__objclass__]
+	"Song.tracks_list.rse.autoAccentuation" -> "Song.tracks_list.rse.autoAccentuation.__objclass__"
+	"Song.masterEffect" [label=masterEffect]
+	Song -> "Song.masterEffect"
+	"Song.masterEffect.volume" [label=volume]
+	"Song.masterEffect" -> "Song.masterEffect.volume"
+	"Song.masterEffect.reverb" [label=reverb]
+	"Song.masterEffect" -> "Song.masterEffect.reverb"
+	"Song.masterEffect.equalizer" [label=equalizer]
+	"Song.masterEffect" -> "Song.masterEffect.equalizer"
+	"Song.masterEffect.equalizer.knobs" [label=knobs]
+	"Song.masterEffect.equalizer" -> "Song.masterEffect.equalizer.knobs"
+	"Song.masterEffect.equalizer.knobs_list" [label="list[10]"]
+	"Song.masterEffect.equalizer.knobs" -> "Song.masterEffect.equalizer.knobs_list"
+	"Song.masterEffect.equalizer.gain" [label=gain]
+	"Song.masterEffect.equalizer" -> "Song.masterEffect.equalizer.gain"
+	"Song._currentRepeatGroup" [label=_currentRepeatGroup]
+	Song -> "Song._currentRepeatGroup"
+	"Song.version" [label=version]
+	Song -> "Song.version"
+}

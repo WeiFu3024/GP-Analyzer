@@ -1,0 +1,772 @@
+digraph {
+	graph [nodesep=0.3 ranksep=1.5]
+	Song [label=Song]
+	"Song.versionTuple" [label=versionTuple]
+	Song -> "Song.versionTuple"
+	"Song.versionTuple.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	Song -> "Song.versionTuple.__spacer__" [style=invis]
+	"Song.versionTuple_list" [label="list[3]"]
+	"Song.versionTuple" -> "Song.versionTuple_list"
+	"Song.versionTuple_list_spacer" [label="" style=invis width=0.6]
+	"Song.versionTuple_list" -> "Song.versionTuple_list_spacer" [style=invis]
+	"Song.clipboard" [label=clipboard]
+	Song -> "Song.clipboard"
+	"Song.clipboard.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	Song -> "Song.clipboard.__spacer__" [style=invis]
+	"Song.title" [label=title]
+	Song -> "Song.title"
+	"Song.title.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	Song -> "Song.title.__spacer__" [style=invis]
+	"Song.subtitle" [label=subtitle]
+	Song -> "Song.subtitle"
+	"Song.subtitle.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	Song -> "Song.subtitle.__spacer__" [style=invis]
+	"Song.artist" [label=artist]
+	Song -> "Song.artist"
+	"Song.artist.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	Song -> "Song.artist.__spacer__" [style=invis]
+	"Song.album" [label=album]
+	Song -> "Song.album"
+	"Song.album.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	Song -> "Song.album.__spacer__" [style=invis]
+	"Song.words" [label=words]
+	Song -> "Song.words"
+	"Song.words.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	Song -> "Song.words.__spacer__" [style=invis]
+	"Song.music" [label=music]
+	Song -> "Song.music"
+	"Song.music.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	Song -> "Song.music.__spacer__" [style=invis]
+	"Song.copyright" [label=copyright]
+	Song -> "Song.copyright"
+	"Song.copyright.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	Song -> "Song.copyright.__spacer__" [style=invis]
+	"Song.tab" [label=tab]
+	Song -> "Song.tab"
+	"Song.tab.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	Song -> "Song.tab.__spacer__" [style=invis]
+	"Song.instructions" [label=instructions]
+	Song -> "Song.instructions"
+	"Song.instructions.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	Song -> "Song.instructions.__spacer__" [style=invis]
+	"Song.notice" [label=notice]
+	Song -> "Song.notice"
+	"Song.notice.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	Song -> "Song.notice.__spacer__" [style=invis]
+	"Song.notice_list" [label="list[0]"]
+	"Song.notice" -> "Song.notice_list"
+	"Song.notice_list_spacer" [label="" style=invis width=0.6]
+	"Song.notice_list" -> "Song.notice_list_spacer" [style=invis]
+	"Song.lyrics" [label=lyrics]
+	Song -> "Song.lyrics"
+	"Song.lyrics.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	Song -> "Song.lyrics.__spacer__" [style=invis]
+	"Song.lyrics.trackChoice" [label=trackChoice]
+	"Song.lyrics" -> "Song.lyrics.trackChoice"
+	"Song.lyrics.trackChoice.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.lyrics" -> "Song.lyrics.trackChoice.__spacer__" [style=invis]
+	"Song.lyrics.lines" [label=lines]
+	"Song.lyrics" -> "Song.lyrics.lines"
+	"Song.lyrics.lines.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.lyrics" -> "Song.lyrics.lines.__spacer__" [style=invis]
+	"Song.lyrics.lines_list" [label="list[5]"]
+	"Song.lyrics.lines" -> "Song.lyrics.lines_list"
+	"Song.lyrics.lines_list_spacer" [label="" style=invis width=0.6]
+	"Song.lyrics.lines_list" -> "Song.lyrics.lines_list_spacer" [style=invis]
+	"Song.lyrics.lines_list.startingMeasure" [label=startingMeasure]
+	"Song.lyrics.lines_list" -> "Song.lyrics.lines_list.startingMeasure"
+	"Song.lyrics.lines_list.startingMeasure.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.lyrics.lines_list" -> "Song.lyrics.lines_list.startingMeasure.__spacer__" [style=invis]
+	"Song.lyrics.lines_list.lyrics" [label=lyrics]
+	"Song.lyrics.lines_list" -> "Song.lyrics.lines_list.lyrics"
+	"Song.lyrics.lines_list.lyrics.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.lyrics.lines_list" -> "Song.lyrics.lines_list.lyrics.__spacer__" [style=invis]
+	"Song.pageSetup" [label=pageSetup]
+	Song -> "Song.pageSetup"
+	"Song.pageSetup.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	Song -> "Song.pageSetup.__spacer__" [style=invis]
+	"Song.pageSetup.pageSize" [label=pageSize]
+	"Song.pageSetup" -> "Song.pageSetup.pageSize"
+	"Song.pageSetup.pageSize.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.pageSetup" -> "Song.pageSetup.pageSize.__spacer__" [style=invis]
+	"Song.pageSetup.pageSize.x" [label=x]
+	"Song.pageSetup.pageSize" -> "Song.pageSetup.pageSize.x"
+	"Song.pageSetup.pageSize.x.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.pageSetup.pageSize" -> "Song.pageSetup.pageSize.x.__spacer__" [style=invis]
+	"Song.pageSetup.pageSize.y" [label=y]
+	"Song.pageSetup.pageSize" -> "Song.pageSetup.pageSize.y"
+	"Song.pageSetup.pageSize.y.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.pageSetup.pageSize" -> "Song.pageSetup.pageSize.y.__spacer__" [style=invis]
+	"Song.pageSetup.pageMargin" [label=pageMargin]
+	"Song.pageSetup" -> "Song.pageSetup.pageMargin"
+	"Song.pageSetup.pageMargin.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.pageSetup" -> "Song.pageSetup.pageMargin.__spacer__" [style=invis]
+	"Song.pageSetup.pageMargin.right" [label=right]
+	"Song.pageSetup.pageMargin" -> "Song.pageSetup.pageMargin.right"
+	"Song.pageSetup.pageMargin.right.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.pageSetup.pageMargin" -> "Song.pageSetup.pageMargin.right.__spacer__" [style=invis]
+	"Song.pageSetup.pageMargin.top" [label=top]
+	"Song.pageSetup.pageMargin" -> "Song.pageSetup.pageMargin.top"
+	"Song.pageSetup.pageMargin.top.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.pageSetup.pageMargin" -> "Song.pageSetup.pageMargin.top.__spacer__" [style=invis]
+	"Song.pageSetup.pageMargin.left" [label=left]
+	"Song.pageSetup.pageMargin" -> "Song.pageSetup.pageMargin.left"
+	"Song.pageSetup.pageMargin.left.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.pageSetup.pageMargin" -> "Song.pageSetup.pageMargin.left.__spacer__" [style=invis]
+	"Song.pageSetup.pageMargin.bottom" [label=bottom]
+	"Song.pageSetup.pageMargin" -> "Song.pageSetup.pageMargin.bottom"
+	"Song.pageSetup.pageMargin.bottom.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.pageSetup.pageMargin" -> "Song.pageSetup.pageMargin.bottom.__spacer__" [style=invis]
+	"Song.pageSetup.scoreSizeProportion" [label=scoreSizeProportion]
+	"Song.pageSetup" -> "Song.pageSetup.scoreSizeProportion"
+	"Song.pageSetup.scoreSizeProportion.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.pageSetup" -> "Song.pageSetup.scoreSizeProportion.__spacer__" [style=invis]
+	"Song.pageSetup.headerAndFooter" [label=headerAndFooter]
+	"Song.pageSetup" -> "Song.pageSetup.headerAndFooter"
+	"Song.pageSetup.headerAndFooter.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.pageSetup" -> "Song.pageSetup.headerAndFooter.__spacer__" [style=invis]
+	"Song.pageSetup.title" [label=title]
+	"Song.pageSetup" -> "Song.pageSetup.title"
+	"Song.pageSetup.title.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.pageSetup" -> "Song.pageSetup.title.__spacer__" [style=invis]
+	"Song.pageSetup.subtitle" [label=subtitle]
+	"Song.pageSetup" -> "Song.pageSetup.subtitle"
+	"Song.pageSetup.subtitle.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.pageSetup" -> "Song.pageSetup.subtitle.__spacer__" [style=invis]
+	"Song.pageSetup.artist" [label=artist]
+	"Song.pageSetup" -> "Song.pageSetup.artist"
+	"Song.pageSetup.artist.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.pageSetup" -> "Song.pageSetup.artist.__spacer__" [style=invis]
+	"Song.pageSetup.album" [label=album]
+	"Song.pageSetup" -> "Song.pageSetup.album"
+	"Song.pageSetup.album.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.pageSetup" -> "Song.pageSetup.album.__spacer__" [style=invis]
+	"Song.pageSetup.words" [label=words]
+	"Song.pageSetup" -> "Song.pageSetup.words"
+	"Song.pageSetup.words.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.pageSetup" -> "Song.pageSetup.words.__spacer__" [style=invis]
+	"Song.pageSetup.music" [label=music]
+	"Song.pageSetup" -> "Song.pageSetup.music"
+	"Song.pageSetup.music.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.pageSetup" -> "Song.pageSetup.music.__spacer__" [style=invis]
+	"Song.pageSetup.wordsAndMusic" [label=wordsAndMusic]
+	"Song.pageSetup" -> "Song.pageSetup.wordsAndMusic"
+	"Song.pageSetup.wordsAndMusic.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.pageSetup" -> "Song.pageSetup.wordsAndMusic.__spacer__" [style=invis]
+	"Song.pageSetup.copyright" [label=copyright]
+	"Song.pageSetup" -> "Song.pageSetup.copyright"
+	"Song.pageSetup.copyright.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.pageSetup" -> "Song.pageSetup.copyright.__spacer__" [style=invis]
+	"Song.pageSetup.pageNumber" [label=pageNumber]
+	"Song.pageSetup" -> "Song.pageSetup.pageNumber"
+	"Song.pageSetup.pageNumber.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.pageSetup" -> "Song.pageSetup.pageNumber.__spacer__" [style=invis]
+	"Song.tempoName" [label=tempoName]
+	Song -> "Song.tempoName"
+	"Song.tempoName.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	Song -> "Song.tempoName.__spacer__" [style=invis]
+	"Song.tempo" [label=tempo]
+	Song -> "Song.tempo"
+	"Song.tempo.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	Song -> "Song.tempo.__spacer__" [style=invis]
+	"Song.hideTempo" [label=hideTempo]
+	Song -> "Song.hideTempo"
+	"Song.hideTempo.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	Song -> "Song.hideTempo.__spacer__" [style=invis]
+	"Song.key" [label=key]
+	Song -> "Song.key"
+	"Song.key.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	Song -> "Song.key.__spacer__" [style=invis]
+	"Song.key._value_" [label=_value_]
+	"Song.key" -> "Song.key._value_"
+	"Song.key._value_.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.key" -> "Song.key._value_.__spacer__" [style=invis]
+	"Song.key._value__list" [label="list[2]"]
+	"Song.key._value_" -> "Song.key._value__list"
+	"Song.key._value__list_spacer" [label="" style=invis width=0.6]
+	"Song.key._value__list" -> "Song.key._value__list_spacer" [style=invis]
+	"Song.key._name_" [label=_name_]
+	"Song.key" -> "Song.key._name_"
+	"Song.key._name_.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.key" -> "Song.key._name_.__spacer__" [style=invis]
+	"Song.key.__objclass__" [label=__objclass__]
+	"Song.key" -> "Song.key.__objclass__"
+	"Song.key.__objclass__.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.key" -> "Song.key.__objclass__.__spacer__" [style=invis]
+	"Song.measureHeaders" [label=measureHeaders]
+	Song -> "Song.measureHeaders"
+	"Song.measureHeaders.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	Song -> "Song.measureHeaders.__spacer__" [style=invis]
+	"Song.measureHeaders_list" [label="list[180]"]
+	"Song.measureHeaders" -> "Song.measureHeaders_list"
+	"Song.measureHeaders_list_spacer" [label="" style=invis width=0.6]
+	"Song.measureHeaders_list" -> "Song.measureHeaders_list_spacer" [style=invis]
+	"Song.measureHeaders_list.number" [label=number]
+	"Song.measureHeaders_list" -> "Song.measureHeaders_list.number"
+	"Song.measureHeaders_list.number.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.measureHeaders_list" -> "Song.measureHeaders_list.number.__spacer__" [style=invis]
+	"Song.measureHeaders_list.start" [label=start]
+	"Song.measureHeaders_list" -> "Song.measureHeaders_list.start"
+	"Song.measureHeaders_list.start.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.measureHeaders_list" -> "Song.measureHeaders_list.start.__spacer__" [style=invis]
+	"Song.measureHeaders_list.hasDoubleBar" [label=hasDoubleBar]
+	"Song.measureHeaders_list" -> "Song.measureHeaders_list.hasDoubleBar"
+	"Song.measureHeaders_list.hasDoubleBar.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.measureHeaders_list" -> "Song.measureHeaders_list.hasDoubleBar.__spacer__" [style=invis]
+	"Song.measureHeaders_list.keySignature" [label=keySignature]
+	"Song.measureHeaders_list" -> "Song.measureHeaders_list.keySignature"
+	"Song.measureHeaders_list.keySignature.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.measureHeaders_list" -> "Song.measureHeaders_list.keySignature.__spacer__" [style=invis]
+	"Song.measureHeaders_list.timeSignature" [label=timeSignature]
+	"Song.measureHeaders_list" -> "Song.measureHeaders_list.timeSignature"
+	"Song.measureHeaders_list.timeSignature.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.measureHeaders_list" -> "Song.measureHeaders_list.timeSignature.__spacer__" [style=invis]
+	"Song.measureHeaders_list.timeSignature.numerator" [label=numerator]
+	"Song.measureHeaders_list.timeSignature" -> "Song.measureHeaders_list.timeSignature.numerator"
+	"Song.measureHeaders_list.timeSignature.numerator.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.measureHeaders_list.timeSignature" -> "Song.measureHeaders_list.timeSignature.numerator.__spacer__" [style=invis]
+	"Song.measureHeaders_list.timeSignature.denominator" [label=denominator]
+	"Song.measureHeaders_list.timeSignature" -> "Song.measureHeaders_list.timeSignature.denominator"
+	"Song.measureHeaders_list.timeSignature.denominator.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.measureHeaders_list.timeSignature" -> "Song.measureHeaders_list.timeSignature.denominator.__spacer__" [style=invis]
+	"Song.measureHeaders_list.timeSignature.denominator.value" [label=value]
+	"Song.measureHeaders_list.timeSignature.denominator" -> "Song.measureHeaders_list.timeSignature.denominator.value"
+	"Song.measureHeaders_list.timeSignature.denominator.value.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.measureHeaders_list.timeSignature.denominator" -> "Song.measureHeaders_list.timeSignature.denominator.value.__spacer__" [style=invis]
+	"Song.measureHeaders_list.timeSignature.denominator.isDotted" [label=isDotted]
+	"Song.measureHeaders_list.timeSignature.denominator" -> "Song.measureHeaders_list.timeSignature.denominator.isDotted"
+	"Song.measureHeaders_list.timeSignature.denominator.isDotted.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.measureHeaders_list.timeSignature.denominator" -> "Song.measureHeaders_list.timeSignature.denominator.isDotted.__spacer__" [style=invis]
+	"Song.measureHeaders_list.timeSignature.denominator.tuplet" [label=tuplet]
+	"Song.measureHeaders_list.timeSignature.denominator" -> "Song.measureHeaders_list.timeSignature.denominator.tuplet"
+	"Song.measureHeaders_list.timeSignature.denominator.tuplet.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.measureHeaders_list.timeSignature.denominator" -> "Song.measureHeaders_list.timeSignature.denominator.tuplet.__spacer__" [style=invis]
+	"Song.measureHeaders_list.timeSignature.denominator.tuplet.enters" [label=enters]
+	"Song.measureHeaders_list.timeSignature.denominator.tuplet" -> "Song.measureHeaders_list.timeSignature.denominator.tuplet.enters"
+	"Song.measureHeaders_list.timeSignature.denominator.tuplet.enters.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.measureHeaders_list.timeSignature.denominator.tuplet" -> "Song.measureHeaders_list.timeSignature.denominator.tuplet.enters.__spacer__" [style=invis]
+	"Song.measureHeaders_list.timeSignature.denominator.tuplet.times" [label=times]
+	"Song.measureHeaders_list.timeSignature.denominator.tuplet" -> "Song.measureHeaders_list.timeSignature.denominator.tuplet.times"
+	"Song.measureHeaders_list.timeSignature.denominator.tuplet.times.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.measureHeaders_list.timeSignature.denominator.tuplet" -> "Song.measureHeaders_list.timeSignature.denominator.tuplet.times.__spacer__" [style=invis]
+	"Song.measureHeaders_list.timeSignature.beams" [label=beams]
+	"Song.measureHeaders_list.timeSignature" -> "Song.measureHeaders_list.timeSignature.beams"
+	"Song.measureHeaders_list.timeSignature.beams.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.measureHeaders_list.timeSignature" -> "Song.measureHeaders_list.timeSignature.beams.__spacer__" [style=invis]
+	"Song.measureHeaders_list.timeSignature.beams_list" [label="list[4]"]
+	"Song.measureHeaders_list.timeSignature.beams" -> "Song.measureHeaders_list.timeSignature.beams_list"
+	"Song.measureHeaders_list.timeSignature.beams_list_spacer" [label="" style=invis width=0.6]
+	"Song.measureHeaders_list.timeSignature.beams_list" -> "Song.measureHeaders_list.timeSignature.beams_list_spacer" [style=invis]
+	"Song.measureHeaders_list.marker" [label=marker]
+	"Song.measureHeaders_list" -> "Song.measureHeaders_list.marker"
+	"Song.measureHeaders_list.marker.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.measureHeaders_list" -> "Song.measureHeaders_list.marker.__spacer__" [style=invis]
+	"Song.measureHeaders_list.marker.title" [label=title]
+	"Song.measureHeaders_list.marker" -> "Song.measureHeaders_list.marker.title"
+	"Song.measureHeaders_list.marker.title.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.measureHeaders_list.marker" -> "Song.measureHeaders_list.marker.title.__spacer__" [style=invis]
+	"Song.measureHeaders_list.marker.color" [label=color]
+	"Song.measureHeaders_list.marker" -> "Song.measureHeaders_list.marker.color"
+	"Song.measureHeaders_list.marker.color.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.measureHeaders_list.marker" -> "Song.measureHeaders_list.marker.color.__spacer__" [style=invis]
+	"Song.measureHeaders_list.marker.color.r" [label=r]
+	"Song.measureHeaders_list.marker.color" -> "Song.measureHeaders_list.marker.color.r"
+	"Song.measureHeaders_list.marker.color.r.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.measureHeaders_list.marker.color" -> "Song.measureHeaders_list.marker.color.r.__spacer__" [style=invis]
+	"Song.measureHeaders_list.marker.color.g" [label=g]
+	"Song.measureHeaders_list.marker.color" -> "Song.measureHeaders_list.marker.color.g"
+	"Song.measureHeaders_list.marker.color.g.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.measureHeaders_list.marker.color" -> "Song.measureHeaders_list.marker.color.g.__spacer__" [style=invis]
+	"Song.measureHeaders_list.marker.color.b" [label=b]
+	"Song.measureHeaders_list.marker.color" -> "Song.measureHeaders_list.marker.color.b"
+	"Song.measureHeaders_list.marker.color.b.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.measureHeaders_list.marker.color" -> "Song.measureHeaders_list.marker.color.b.__spacer__" [style=invis]
+	"Song.measureHeaders_list.isRepeatOpen" [label=isRepeatOpen]
+	"Song.measureHeaders_list" -> "Song.measureHeaders_list.isRepeatOpen"
+	"Song.measureHeaders_list.isRepeatOpen.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.measureHeaders_list" -> "Song.measureHeaders_list.isRepeatOpen.__spacer__" [style=invis]
+	"Song.measureHeaders_list.repeatAlternative" [label=repeatAlternative]
+	"Song.measureHeaders_list" -> "Song.measureHeaders_list.repeatAlternative"
+	"Song.measureHeaders_list.repeatAlternative.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.measureHeaders_list" -> "Song.measureHeaders_list.repeatAlternative.__spacer__" [style=invis]
+	"Song.measureHeaders_list.repeatClose" [label=repeatClose]
+	"Song.measureHeaders_list" -> "Song.measureHeaders_list.repeatClose"
+	"Song.measureHeaders_list.repeatClose.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.measureHeaders_list" -> "Song.measureHeaders_list.repeatClose.__spacer__" [style=invis]
+	"Song.measureHeaders_list.tripletFeel" [label=tripletFeel]
+	"Song.measureHeaders_list" -> "Song.measureHeaders_list.tripletFeel"
+	"Song.measureHeaders_list.tripletFeel.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.measureHeaders_list" -> "Song.measureHeaders_list.tripletFeel.__spacer__" [style=invis]
+	"Song.measureHeaders_list.tripletFeel._value_" [label=_value_]
+	"Song.measureHeaders_list.tripletFeel" -> "Song.measureHeaders_list.tripletFeel._value_"
+	"Song.measureHeaders_list.tripletFeel._value_.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.measureHeaders_list.tripletFeel" -> "Song.measureHeaders_list.tripletFeel._value_.__spacer__" [style=invis]
+	"Song.measureHeaders_list.tripletFeel._name_" [label=_name_]
+	"Song.measureHeaders_list.tripletFeel" -> "Song.measureHeaders_list.tripletFeel._name_"
+	"Song.measureHeaders_list.tripletFeel._name_.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.measureHeaders_list.tripletFeel" -> "Song.measureHeaders_list.tripletFeel._name_.__spacer__" [style=invis]
+	"Song.measureHeaders_list.tripletFeel.__objclass__" [label=__objclass__]
+	"Song.measureHeaders_list.tripletFeel" -> "Song.measureHeaders_list.tripletFeel.__objclass__"
+	"Song.measureHeaders_list.tripletFeel.__objclass__.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.measureHeaders_list.tripletFeel" -> "Song.measureHeaders_list.tripletFeel.__objclass__.__spacer__" [style=invis]
+	"Song.measureHeaders_list.direction" [label=direction]
+	"Song.measureHeaders_list" -> "Song.measureHeaders_list.direction"
+	"Song.measureHeaders_list.direction.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.measureHeaders_list" -> "Song.measureHeaders_list.direction.__spacer__" [style=invis]
+	"Song.measureHeaders_list.fromDirection" [label=fromDirection]
+	"Song.measureHeaders_list" -> "Song.measureHeaders_list.fromDirection"
+	"Song.measureHeaders_list.fromDirection.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.measureHeaders_list" -> "Song.measureHeaders_list.fromDirection.__spacer__" [style=invis]
+	"Song.measureHeaders_list.song" [label=song]
+	"Song.measureHeaders_list" -> "Song.measureHeaders_list.song"
+	"Song.measureHeaders_list.song.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.measureHeaders_list" -> "Song.measureHeaders_list.song.__spacer__" [style=invis]
+	"Song.measureHeaders_list.repeatGroup" [label=repeatGroup]
+	"Song.measureHeaders_list" -> "Song.measureHeaders_list.repeatGroup"
+	"Song.measureHeaders_list.repeatGroup.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.measureHeaders_list" -> "Song.measureHeaders_list.repeatGroup.__spacer__" [style=invis]
+	"Song.measureHeaders_list.repeatGroup.measureHeaders" [label=measureHeaders]
+	"Song.measureHeaders_list.repeatGroup" -> "Song.measureHeaders_list.repeatGroup.measureHeaders"
+	"Song.measureHeaders_list.repeatGroup.measureHeaders.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.measureHeaders_list.repeatGroup" -> "Song.measureHeaders_list.repeatGroup.measureHeaders.__spacer__" [style=invis]
+	"Song.measureHeaders_list.repeatGroup.measureHeaders_list" [label="list[180]"]
+	"Song.measureHeaders_list.repeatGroup.measureHeaders" -> "Song.measureHeaders_list.repeatGroup.measureHeaders_list"
+	"Song.measureHeaders_list.repeatGroup.measureHeaders_list_spacer" [label="" style=invis width=0.6]
+	"Song.measureHeaders_list.repeatGroup.measureHeaders_list" -> "Song.measureHeaders_list.repeatGroup.measureHeaders_list_spacer" [style=invis]
+	"Song.measureHeaders_list.repeatGroup.closings" [label=closings]
+	"Song.measureHeaders_list.repeatGroup" -> "Song.measureHeaders_list.repeatGroup.closings"
+	"Song.measureHeaders_list.repeatGroup.closings.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.measureHeaders_list.repeatGroup" -> "Song.measureHeaders_list.repeatGroup.closings.__spacer__" [style=invis]
+	"Song.measureHeaders_list.repeatGroup.closings_list" [label="list[0]"]
+	"Song.measureHeaders_list.repeatGroup.closings" -> "Song.measureHeaders_list.repeatGroup.closings_list"
+	"Song.measureHeaders_list.repeatGroup.closings_list_spacer" [label="" style=invis width=0.6]
+	"Song.measureHeaders_list.repeatGroup.closings_list" -> "Song.measureHeaders_list.repeatGroup.closings_list_spacer" [style=invis]
+	"Song.measureHeaders_list.repeatGroup.openings" [label=openings]
+	"Song.measureHeaders_list.repeatGroup" -> "Song.measureHeaders_list.repeatGroup.openings"
+	"Song.measureHeaders_list.repeatGroup.openings.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.measureHeaders_list.repeatGroup" -> "Song.measureHeaders_list.repeatGroup.openings.__spacer__" [style=invis]
+	"Song.measureHeaders_list.repeatGroup.openings_list" [label="list[1]"]
+	"Song.measureHeaders_list.repeatGroup.openings" -> "Song.measureHeaders_list.repeatGroup.openings_list"
+	"Song.measureHeaders_list.repeatGroup.openings_list_spacer" [label="" style=invis width=0.6]
+	"Song.measureHeaders_list.repeatGroup.openings_list" -> "Song.measureHeaders_list.repeatGroup.openings_list_spacer" [style=invis]
+	"Song.measureHeaders_list.repeatGroup.isClosed" [label=isClosed]
+	"Song.measureHeaders_list.repeatGroup" -> "Song.measureHeaders_list.repeatGroup.isClosed"
+	"Song.measureHeaders_list.repeatGroup.isClosed.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.measureHeaders_list.repeatGroup" -> "Song.measureHeaders_list.repeatGroup.isClosed.__spacer__" [style=invis]
+	"Song.tracks" [label=tracks]
+	Song -> "Song.tracks"
+	"Song.tracks.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	Song -> "Song.tracks.__spacer__" [style=invis]
+	"Song.tracks_list" [label="list[6]"]
+	"Song.tracks" -> "Song.tracks_list"
+	"Song.tracks_list_spacer" [label="" style=invis width=0.6]
+	"Song.tracks_list" -> "Song.tracks_list_spacer" [style=invis]
+	"Song.tracks_list.song" [label=song]
+	"Song.tracks_list" -> "Song.tracks_list.song"
+	"Song.tracks_list.song.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.tracks_list" -> "Song.tracks_list.song.__spacer__" [style=invis]
+	"Song.tracks_list.number" [label=number]
+	"Song.tracks_list" -> "Song.tracks_list.number"
+	"Song.tracks_list.number.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.tracks_list" -> "Song.tracks_list.number.__spacer__" [style=invis]
+	"Song.tracks_list.fretCount" [label=fretCount]
+	"Song.tracks_list" -> "Song.tracks_list.fretCount"
+	"Song.tracks_list.fretCount.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.tracks_list" -> "Song.tracks_list.fretCount.__spacer__" [style=invis]
+	"Song.tracks_list.offset" [label=offset]
+	"Song.tracks_list" -> "Song.tracks_list.offset"
+	"Song.tracks_list.offset.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.tracks_list" -> "Song.tracks_list.offset.__spacer__" [style=invis]
+	"Song.tracks_list.isPercussionTrack" [label=isPercussionTrack]
+	"Song.tracks_list" -> "Song.tracks_list.isPercussionTrack"
+	"Song.tracks_list.isPercussionTrack.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.tracks_list" -> "Song.tracks_list.isPercussionTrack.__spacer__" [style=invis]
+	"Song.tracks_list.is12StringedGuitarTrack" [label=is12StringedGuitarTrack]
+	"Song.tracks_list" -> "Song.tracks_list.is12StringedGuitarTrack"
+	"Song.tracks_list.is12StringedGuitarTrack.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.tracks_list" -> "Song.tracks_list.is12StringedGuitarTrack.__spacer__" [style=invis]
+	"Song.tracks_list.isBanjoTrack" [label=isBanjoTrack]
+	"Song.tracks_list" -> "Song.tracks_list.isBanjoTrack"
+	"Song.tracks_list.isBanjoTrack.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.tracks_list" -> "Song.tracks_list.isBanjoTrack.__spacer__" [style=invis]
+	"Song.tracks_list.isVisible" [label=isVisible]
+	"Song.tracks_list" -> "Song.tracks_list.isVisible"
+	"Song.tracks_list.isVisible.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.tracks_list" -> "Song.tracks_list.isVisible.__spacer__" [style=invis]
+	"Song.tracks_list.isSolo" [label=isSolo]
+	"Song.tracks_list" -> "Song.tracks_list.isSolo"
+	"Song.tracks_list.isSolo.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.tracks_list" -> "Song.tracks_list.isSolo.__spacer__" [style=invis]
+	"Song.tracks_list.isMute" [label=isMute]
+	"Song.tracks_list" -> "Song.tracks_list.isMute"
+	"Song.tracks_list.isMute.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.tracks_list" -> "Song.tracks_list.isMute.__spacer__" [style=invis]
+	"Song.tracks_list.indicateTuning" [label=indicateTuning]
+	"Song.tracks_list" -> "Song.tracks_list.indicateTuning"
+	"Song.tracks_list.indicateTuning.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.tracks_list" -> "Song.tracks_list.indicateTuning.__spacer__" [style=invis]
+	"Song.tracks_list.name" [label=name]
+	"Song.tracks_list" -> "Song.tracks_list.name"
+	"Song.tracks_list.name.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.tracks_list" -> "Song.tracks_list.name.__spacer__" [style=invis]
+	"Song.tracks_list.measures" [label=measures]
+	"Song.tracks_list" -> "Song.tracks_list.measures"
+	"Song.tracks_list.measures.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.tracks_list" -> "Song.tracks_list.measures.__spacer__" [style=invis]
+	"Song.tracks_list.measures_list" [label="list[180]"]
+	"Song.tracks_list.measures" -> "Song.tracks_list.measures_list"
+	"Song.tracks_list.measures_list_spacer" [label="" style=invis width=0.6]
+	"Song.tracks_list.measures_list" -> "Song.tracks_list.measures_list_spacer" [style=invis]
+	"Song.tracks_list.measures_list.track" [label=track]
+	"Song.tracks_list.measures_list" -> "Song.tracks_list.measures_list.track"
+	"Song.tracks_list.measures_list.track.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.tracks_list.measures_list" -> "Song.tracks_list.measures_list.track.__spacer__" [style=invis]
+	"Song.tracks_list.measures_list.header" [label=header]
+	"Song.tracks_list.measures_list" -> "Song.tracks_list.measures_list.header"
+	"Song.tracks_list.measures_list.header.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.tracks_list.measures_list" -> "Song.tracks_list.measures_list.header.__spacer__" [style=invis]
+	"Song.tracks_list.measures_list.clef" [label=clef]
+	"Song.tracks_list.measures_list" -> "Song.tracks_list.measures_list.clef"
+	"Song.tracks_list.measures_list.clef.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.tracks_list.measures_list" -> "Song.tracks_list.measures_list.clef.__spacer__" [style=invis]
+	"Song.tracks_list.measures_list.clef._value_" [label=_value_]
+	"Song.tracks_list.measures_list.clef" -> "Song.tracks_list.measures_list.clef._value_"
+	"Song.tracks_list.measures_list.clef._value_.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.tracks_list.measures_list.clef" -> "Song.tracks_list.measures_list.clef._value_.__spacer__" [style=invis]
+	"Song.tracks_list.measures_list.clef._name_" [label=_name_]
+	"Song.tracks_list.measures_list.clef" -> "Song.tracks_list.measures_list.clef._name_"
+	"Song.tracks_list.measures_list.clef._name_.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.tracks_list.measures_list.clef" -> "Song.tracks_list.measures_list.clef._name_.__spacer__" [style=invis]
+	"Song.tracks_list.measures_list.clef.__objclass__" [label=__objclass__]
+	"Song.tracks_list.measures_list.clef" -> "Song.tracks_list.measures_list.clef.__objclass__"
+	"Song.tracks_list.measures_list.clef.__objclass__.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.tracks_list.measures_list.clef" -> "Song.tracks_list.measures_list.clef.__objclass__.__spacer__" [style=invis]
+	"Song.tracks_list.measures_list.voices" [label=voices]
+	"Song.tracks_list.measures_list" -> "Song.tracks_list.measures_list.voices"
+	"Song.tracks_list.measures_list.voices.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.tracks_list.measures_list" -> "Song.tracks_list.measures_list.voices.__spacer__" [style=invis]
+	"Song.tracks_list.measures_list.voices_list" [label="list[2]"]
+	"Song.tracks_list.measures_list.voices" -> "Song.tracks_list.measures_list.voices_list"
+	"Song.tracks_list.measures_list.voices_list_spacer" [label="" style=invis width=0.6]
+	"Song.tracks_list.measures_list.voices_list" -> "Song.tracks_list.measures_list.voices_list_spacer" [style=invis]
+	"Song.tracks_list.measures_list.voices_list.measure" [label=measure]
+	"Song.tracks_list.measures_list.voices_list" -> "Song.tracks_list.measures_list.voices_list.measure"
+	"Song.tracks_list.measures_list.voices_list.measure.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.tracks_list.measures_list.voices_list" -> "Song.tracks_list.measures_list.voices_list.measure.__spacer__" [style=invis]
+	"Song.tracks_list.measures_list.voices_list.beats" [label=beats]
+	"Song.tracks_list.measures_list.voices_list" -> "Song.tracks_list.measures_list.voices_list.beats"
+	"Song.tracks_list.measures_list.voices_list.beats.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.tracks_list.measures_list.voices_list" -> "Song.tracks_list.measures_list.voices_list.beats.__spacer__" [style=invis]
+	"Song.tracks_list.measures_list.voices_list.beats_list" [label="list[1]"]
+	"Song.tracks_list.measures_list.voices_list.beats" -> "Song.tracks_list.measures_list.voices_list.beats_list"
+	"Song.tracks_list.measures_list.voices_list.beats_list_spacer" [label="" style=invis width=0.6]
+	"Song.tracks_list.measures_list.voices_list.beats_list" -> "Song.tracks_list.measures_list.voices_list.beats_list_spacer" [style=invis]
+	"Song.tracks_list.measures_list.voices_list.beats_list.voice" [label=voice]
+	"Song.tracks_list.measures_list.voices_list.beats_list" -> "Song.tracks_list.measures_list.voices_list.beats_list.voice"
+	"Song.tracks_list.measures_list.voices_list.beats_list.voice.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.tracks_list.measures_list.voices_list.beats_list" -> "Song.tracks_list.measures_list.voices_list.beats_list.voice.__spacer__" [style=invis]
+	"Song.tracks_list.measures_list.voices_list.beats_list.notes" [label=notes]
+	"Song.tracks_list.measures_list.voices_list.beats_list" -> "Song.tracks_list.measures_list.voices_list.beats_list.notes"
+	"Song.tracks_list.measures_list.voices_list.beats_list.notes.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.tracks_list.measures_list.voices_list.beats_list" -> "Song.tracks_list.measures_list.voices_list.beats_list.notes.__spacer__" [style=invis]
+	"Song.tracks_list.measures_list.voices_list.beats_list.notes_list" [label="list[0]"]
+	"Song.tracks_list.measures_list.voices_list.beats_list.notes" -> "Song.tracks_list.measures_list.voices_list.beats_list.notes_list"
+	"Song.tracks_list.measures_list.voices_list.beats_list.notes_list_spacer" [label="" style=invis width=0.6]
+	"Song.tracks_list.measures_list.voices_list.beats_list.notes_list" -> "Song.tracks_list.measures_list.voices_list.beats_list.notes_list_spacer" [style=invis]
+	"Song.tracks_list.measures_list.voices_list.beats_list.duration" [label=duration]
+	"Song.tracks_list.measures_list.voices_list.beats_list" -> "Song.tracks_list.measures_list.voices_list.beats_list.duration"
+	"Song.tracks_list.measures_list.voices_list.beats_list.duration.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.tracks_list.measures_list.voices_list.beats_list" -> "Song.tracks_list.measures_list.voices_list.beats_list.duration.__spacer__" [style=invis]
+	"Song.tracks_list.measures_list.voices_list.beats_list.text" [label=text]
+	"Song.tracks_list.measures_list.voices_list.beats_list" -> "Song.tracks_list.measures_list.voices_list.beats_list.text"
+	"Song.tracks_list.measures_list.voices_list.beats_list.text.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.tracks_list.measures_list.voices_list.beats_list" -> "Song.tracks_list.measures_list.voices_list.beats_list.text.__spacer__" [style=invis]
+	"Song.tracks_list.measures_list.voices_list.beats_list.start" [label=start]
+	"Song.tracks_list.measures_list.voices_list.beats_list" -> "Song.tracks_list.measures_list.voices_list.beats_list.start"
+	"Song.tracks_list.measures_list.voices_list.beats_list.start.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.tracks_list.measures_list.voices_list.beats_list" -> "Song.tracks_list.measures_list.voices_list.beats_list.start.__spacer__" [style=invis]
+	"Song.tracks_list.measures_list.voices_list.beats_list.effect" [label=effect]
+	"Song.tracks_list.measures_list.voices_list.beats_list" -> "Song.tracks_list.measures_list.voices_list.beats_list.effect"
+	"Song.tracks_list.measures_list.voices_list.beats_list.effect.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.tracks_list.measures_list.voices_list.beats_list" -> "Song.tracks_list.measures_list.voices_list.beats_list.effect.__spacer__" [style=invis]
+	"Song.tracks_list.measures_list.voices_list.beats_list.octave" [label=octave]
+	"Song.tracks_list.measures_list.voices_list.beats_list" -> "Song.tracks_list.measures_list.voices_list.beats_list.octave"
+	"Song.tracks_list.measures_list.voices_list.beats_list.octave.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.tracks_list.measures_list.voices_list.beats_list" -> "Song.tracks_list.measures_list.voices_list.beats_list.octave.__spacer__" [style=invis]
+	"Song.tracks_list.measures_list.voices_list.beats_list.display" [label=display]
+	"Song.tracks_list.measures_list.voices_list.beats_list" -> "Song.tracks_list.measures_list.voices_list.beats_list.display"
+	"Song.tracks_list.measures_list.voices_list.beats_list.display.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.tracks_list.measures_list.voices_list.beats_list" -> "Song.tracks_list.measures_list.voices_list.beats_list.display.__spacer__" [style=invis]
+	"Song.tracks_list.measures_list.voices_list.beats_list.status" [label=status]
+	"Song.tracks_list.measures_list.voices_list.beats_list" -> "Song.tracks_list.measures_list.voices_list.beats_list.status"
+	"Song.tracks_list.measures_list.voices_list.beats_list.status.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.tracks_list.measures_list.voices_list.beats_list" -> "Song.tracks_list.measures_list.voices_list.beats_list.status.__spacer__" [style=invis]
+	"Song.tracks_list.measures_list.voices_list.direction" [label=direction]
+	"Song.tracks_list.measures_list.voices_list" -> "Song.tracks_list.measures_list.voices_list.direction"
+	"Song.tracks_list.measures_list.voices_list.direction.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.tracks_list.measures_list.voices_list" -> "Song.tracks_list.measures_list.voices_list.direction.__spacer__" [style=invis]
+	"Song.tracks_list.measures_list.voices_list.direction._value_" [label=_value_]
+	"Song.tracks_list.measures_list.voices_list.direction" -> "Song.tracks_list.measures_list.voices_list.direction._value_"
+	"Song.tracks_list.measures_list.voices_list.direction._value_.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.tracks_list.measures_list.voices_list.direction" -> "Song.tracks_list.measures_list.voices_list.direction._value_.__spacer__" [style=invis]
+	"Song.tracks_list.measures_list.voices_list.direction._name_" [label=_name_]
+	"Song.tracks_list.measures_list.voices_list.direction" -> "Song.tracks_list.measures_list.voices_list.direction._name_"
+	"Song.tracks_list.measures_list.voices_list.direction._name_.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.tracks_list.measures_list.voices_list.direction" -> "Song.tracks_list.measures_list.voices_list.direction._name_.__spacer__" [style=invis]
+	"Song.tracks_list.measures_list.voices_list.direction.__objclass__" [label=__objclass__]
+	"Song.tracks_list.measures_list.voices_list.direction" -> "Song.tracks_list.measures_list.voices_list.direction.__objclass__"
+	"Song.tracks_list.measures_list.voices_list.direction.__objclass__.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.tracks_list.measures_list.voices_list.direction" -> "Song.tracks_list.measures_list.voices_list.direction.__objclass__.__spacer__" [style=invis]
+	"Song.tracks_list.measures_list.lineBreak" [label=lineBreak]
+	"Song.tracks_list.measures_list" -> "Song.tracks_list.measures_list.lineBreak"
+	"Song.tracks_list.measures_list.lineBreak.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.tracks_list.measures_list" -> "Song.tracks_list.measures_list.lineBreak.__spacer__" [style=invis]
+	"Song.tracks_list.measures_list.lineBreak._value_" [label=_value_]
+	"Song.tracks_list.measures_list.lineBreak" -> "Song.tracks_list.measures_list.lineBreak._value_"
+	"Song.tracks_list.measures_list.lineBreak._value_.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.tracks_list.measures_list.lineBreak" -> "Song.tracks_list.measures_list.lineBreak._value_.__spacer__" [style=invis]
+	"Song.tracks_list.measures_list.lineBreak._name_" [label=_name_]
+	"Song.tracks_list.measures_list.lineBreak" -> "Song.tracks_list.measures_list.lineBreak._name_"
+	"Song.tracks_list.measures_list.lineBreak._name_.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.tracks_list.measures_list.lineBreak" -> "Song.tracks_list.measures_list.lineBreak._name_.__spacer__" [style=invis]
+	"Song.tracks_list.measures_list.lineBreak.__objclass__" [label=__objclass__]
+	"Song.tracks_list.measures_list.lineBreak" -> "Song.tracks_list.measures_list.lineBreak.__objclass__"
+	"Song.tracks_list.measures_list.lineBreak.__objclass__.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.tracks_list.measures_list.lineBreak" -> "Song.tracks_list.measures_list.lineBreak.__objclass__.__spacer__" [style=invis]
+	"Song.tracks_list.strings" [label=strings]
+	"Song.tracks_list" -> "Song.tracks_list.strings"
+	"Song.tracks_list.strings.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.tracks_list" -> "Song.tracks_list.strings.__spacer__" [style=invis]
+	"Song.tracks_list.strings_list" [label="list[6]"]
+	"Song.tracks_list.strings" -> "Song.tracks_list.strings_list"
+	"Song.tracks_list.strings_list_spacer" [label="" style=invis width=0.6]
+	"Song.tracks_list.strings_list" -> "Song.tracks_list.strings_list_spacer" [style=invis]
+	"Song.tracks_list.strings_list.number" [label=number]
+	"Song.tracks_list.strings_list" -> "Song.tracks_list.strings_list.number"
+	"Song.tracks_list.strings_list.number.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.tracks_list.strings_list" -> "Song.tracks_list.strings_list.number.__spacer__" [style=invis]
+	"Song.tracks_list.strings_list.value" [label=value]
+	"Song.tracks_list.strings_list" -> "Song.tracks_list.strings_list.value"
+	"Song.tracks_list.strings_list.value.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.tracks_list.strings_list" -> "Song.tracks_list.strings_list.value.__spacer__" [style=invis]
+	"Song.tracks_list.port" [label=port]
+	"Song.tracks_list" -> "Song.tracks_list.port"
+	"Song.tracks_list.port.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.tracks_list" -> "Song.tracks_list.port.__spacer__" [style=invis]
+	"Song.tracks_list.channel" [label=channel]
+	"Song.tracks_list" -> "Song.tracks_list.channel"
+	"Song.tracks_list.channel.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.tracks_list" -> "Song.tracks_list.channel.__spacer__" [style=invis]
+	"Song.tracks_list.channel.channel" [label=channel]
+	"Song.tracks_list.channel" -> "Song.tracks_list.channel.channel"
+	"Song.tracks_list.channel.channel.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.tracks_list.channel" -> "Song.tracks_list.channel.channel.__spacer__" [style=invis]
+	"Song.tracks_list.channel.effectChannel" [label=effectChannel]
+	"Song.tracks_list.channel" -> "Song.tracks_list.channel.effectChannel"
+	"Song.tracks_list.channel.effectChannel.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.tracks_list.channel" -> "Song.tracks_list.channel.effectChannel.__spacer__" [style=invis]
+	"Song.tracks_list.channel.instrument" [label=instrument]
+	"Song.tracks_list.channel" -> "Song.tracks_list.channel.instrument"
+	"Song.tracks_list.channel.instrument.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.tracks_list.channel" -> "Song.tracks_list.channel.instrument.__spacer__" [style=invis]
+	"Song.tracks_list.channel.volume" [label=volume]
+	"Song.tracks_list.channel" -> "Song.tracks_list.channel.volume"
+	"Song.tracks_list.channel.volume.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.tracks_list.channel" -> "Song.tracks_list.channel.volume.__spacer__" [style=invis]
+	"Song.tracks_list.channel.balance" [label=balance]
+	"Song.tracks_list.channel" -> "Song.tracks_list.channel.balance"
+	"Song.tracks_list.channel.balance.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.tracks_list.channel" -> "Song.tracks_list.channel.balance.__spacer__" [style=invis]
+	"Song.tracks_list.channel.chorus" [label=chorus]
+	"Song.tracks_list.channel" -> "Song.tracks_list.channel.chorus"
+	"Song.tracks_list.channel.chorus.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.tracks_list.channel" -> "Song.tracks_list.channel.chorus.__spacer__" [style=invis]
+	"Song.tracks_list.channel.reverb" [label=reverb]
+	"Song.tracks_list.channel" -> "Song.tracks_list.channel.reverb"
+	"Song.tracks_list.channel.reverb.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.tracks_list.channel" -> "Song.tracks_list.channel.reverb.__spacer__" [style=invis]
+	"Song.tracks_list.channel.phaser" [label=phaser]
+	"Song.tracks_list.channel" -> "Song.tracks_list.channel.phaser"
+	"Song.tracks_list.channel.phaser.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.tracks_list.channel" -> "Song.tracks_list.channel.phaser.__spacer__" [style=invis]
+	"Song.tracks_list.channel.tremolo" [label=tremolo]
+	"Song.tracks_list.channel" -> "Song.tracks_list.channel.tremolo"
+	"Song.tracks_list.channel.tremolo.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.tracks_list.channel" -> "Song.tracks_list.channel.tremolo.__spacer__" [style=invis]
+	"Song.tracks_list.channel.bank" [label=bank]
+	"Song.tracks_list.channel" -> "Song.tracks_list.channel.bank"
+	"Song.tracks_list.channel.bank.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.tracks_list.channel" -> "Song.tracks_list.channel.bank.__spacer__" [style=invis]
+	"Song.tracks_list.color" [label=color]
+	"Song.tracks_list" -> "Song.tracks_list.color"
+	"Song.tracks_list.color.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.tracks_list" -> "Song.tracks_list.color.__spacer__" [style=invis]
+	"Song.tracks_list.color.r" [label=r]
+	"Song.tracks_list.color" -> "Song.tracks_list.color.r"
+	"Song.tracks_list.color.r.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.tracks_list.color" -> "Song.tracks_list.color.r.__spacer__" [style=invis]
+	"Song.tracks_list.color.g" [label=g]
+	"Song.tracks_list.color" -> "Song.tracks_list.color.g"
+	"Song.tracks_list.color.g.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.tracks_list.color" -> "Song.tracks_list.color.g.__spacer__" [style=invis]
+	"Song.tracks_list.color.b" [label=b]
+	"Song.tracks_list.color" -> "Song.tracks_list.color.b"
+	"Song.tracks_list.color.b.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.tracks_list.color" -> "Song.tracks_list.color.b.__spacer__" [style=invis]
+	"Song.tracks_list.settings" [label=settings]
+	"Song.tracks_list" -> "Song.tracks_list.settings"
+	"Song.tracks_list.settings.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.tracks_list" -> "Song.tracks_list.settings.__spacer__" [style=invis]
+	"Song.tracks_list.settings.tablature" [label=tablature]
+	"Song.tracks_list.settings" -> "Song.tracks_list.settings.tablature"
+	"Song.tracks_list.settings.tablature.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.tracks_list.settings" -> "Song.tracks_list.settings.tablature.__spacer__" [style=invis]
+	"Song.tracks_list.settings.notation" [label=notation]
+	"Song.tracks_list.settings" -> "Song.tracks_list.settings.notation"
+	"Song.tracks_list.settings.notation.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.tracks_list.settings" -> "Song.tracks_list.settings.notation.__spacer__" [style=invis]
+	"Song.tracks_list.settings.diagramsAreBelow" [label=diagramsAreBelow]
+	"Song.tracks_list.settings" -> "Song.tracks_list.settings.diagramsAreBelow"
+	"Song.tracks_list.settings.diagramsAreBelow.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.tracks_list.settings" -> "Song.tracks_list.settings.diagramsAreBelow.__spacer__" [style=invis]
+	"Song.tracks_list.settings.showRhythm" [label=showRhythm]
+	"Song.tracks_list.settings" -> "Song.tracks_list.settings.showRhythm"
+	"Song.tracks_list.settings.showRhythm.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.tracks_list.settings" -> "Song.tracks_list.settings.showRhythm.__spacer__" [style=invis]
+	"Song.tracks_list.settings.forceHorizontal" [label=forceHorizontal]
+	"Song.tracks_list.settings" -> "Song.tracks_list.settings.forceHorizontal"
+	"Song.tracks_list.settings.forceHorizontal.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.tracks_list.settings" -> "Song.tracks_list.settings.forceHorizontal.__spacer__" [style=invis]
+	"Song.tracks_list.settings.forceChannels" [label=forceChannels]
+	"Song.tracks_list.settings" -> "Song.tracks_list.settings.forceChannels"
+	"Song.tracks_list.settings.forceChannels.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.tracks_list.settings" -> "Song.tracks_list.settings.forceChannels.__spacer__" [style=invis]
+	"Song.tracks_list.settings.diagramList" [label=diagramList]
+	"Song.tracks_list.settings" -> "Song.tracks_list.settings.diagramList"
+	"Song.tracks_list.settings.diagramList.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.tracks_list.settings" -> "Song.tracks_list.settings.diagramList.__spacer__" [style=invis]
+	"Song.tracks_list.settings.diagramsInScore" [label=diagramsInScore]
+	"Song.tracks_list.settings" -> "Song.tracks_list.settings.diagramsInScore"
+	"Song.tracks_list.settings.diagramsInScore.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.tracks_list.settings" -> "Song.tracks_list.settings.diagramsInScore.__spacer__" [style=invis]
+	"Song.tracks_list.settings.autoLetRing" [label=autoLetRing]
+	"Song.tracks_list.settings" -> "Song.tracks_list.settings.autoLetRing"
+	"Song.tracks_list.settings.autoLetRing.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.tracks_list.settings" -> "Song.tracks_list.settings.autoLetRing.__spacer__" [style=invis]
+	"Song.tracks_list.settings.autoBrush" [label=autoBrush]
+	"Song.tracks_list.settings" -> "Song.tracks_list.settings.autoBrush"
+	"Song.tracks_list.settings.autoBrush.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.tracks_list.settings" -> "Song.tracks_list.settings.autoBrush.__spacer__" [style=invis]
+	"Song.tracks_list.settings.extendRhythmic" [label=extendRhythmic]
+	"Song.tracks_list.settings" -> "Song.tracks_list.settings.extendRhythmic"
+	"Song.tracks_list.settings.extendRhythmic.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.tracks_list.settings" -> "Song.tracks_list.settings.extendRhythmic.__spacer__" [style=invis]
+	"Song.tracks_list.useRSE" [label=useRSE]
+	"Song.tracks_list" -> "Song.tracks_list.useRSE"
+	"Song.tracks_list.useRSE.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.tracks_list" -> "Song.tracks_list.useRSE.__spacer__" [style=invis]
+	"Song.tracks_list.rse" [label=rse]
+	"Song.tracks_list" -> "Song.tracks_list.rse"
+	"Song.tracks_list.rse.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.tracks_list" -> "Song.tracks_list.rse.__spacer__" [style=invis]
+	"Song.tracks_list.rse.instrument" [label=instrument]
+	"Song.tracks_list.rse" -> "Song.tracks_list.rse.instrument"
+	"Song.tracks_list.rse.instrument.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.tracks_list.rse" -> "Song.tracks_list.rse.instrument.__spacer__" [style=invis]
+	"Song.tracks_list.rse.instrument.instrument" [label=instrument]
+	"Song.tracks_list.rse.instrument" -> "Song.tracks_list.rse.instrument.instrument"
+	"Song.tracks_list.rse.instrument.instrument.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.tracks_list.rse.instrument" -> "Song.tracks_list.rse.instrument.instrument.__spacer__" [style=invis]
+	"Song.tracks_list.rse.instrument.unknown" [label=unknown]
+	"Song.tracks_list.rse.instrument" -> "Song.tracks_list.rse.instrument.unknown"
+	"Song.tracks_list.rse.instrument.unknown.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.tracks_list.rse.instrument" -> "Song.tracks_list.rse.instrument.unknown.__spacer__" [style=invis]
+	"Song.tracks_list.rse.instrument.soundBank" [label=soundBank]
+	"Song.tracks_list.rse.instrument" -> "Song.tracks_list.rse.instrument.soundBank"
+	"Song.tracks_list.rse.instrument.soundBank.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.tracks_list.rse.instrument" -> "Song.tracks_list.rse.instrument.soundBank.__spacer__" [style=invis]
+	"Song.tracks_list.rse.instrument.effectNumber" [label=effectNumber]
+	"Song.tracks_list.rse.instrument" -> "Song.tracks_list.rse.instrument.effectNumber"
+	"Song.tracks_list.rse.instrument.effectNumber.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.tracks_list.rse.instrument" -> "Song.tracks_list.rse.instrument.effectNumber.__spacer__" [style=invis]
+	"Song.tracks_list.rse.instrument.effectCategory" [label=effectCategory]
+	"Song.tracks_list.rse.instrument" -> "Song.tracks_list.rse.instrument.effectCategory"
+	"Song.tracks_list.rse.instrument.effectCategory.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.tracks_list.rse.instrument" -> "Song.tracks_list.rse.instrument.effectCategory.__spacer__" [style=invis]
+	"Song.tracks_list.rse.instrument.effect" [label=effect]
+	"Song.tracks_list.rse.instrument" -> "Song.tracks_list.rse.instrument.effect"
+	"Song.tracks_list.rse.instrument.effect.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.tracks_list.rse.instrument" -> "Song.tracks_list.rse.instrument.effect.__spacer__" [style=invis]
+	"Song.tracks_list.rse.equalizer" [label=equalizer]
+	"Song.tracks_list.rse" -> "Song.tracks_list.rse.equalizer"
+	"Song.tracks_list.rse.equalizer.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.tracks_list.rse" -> "Song.tracks_list.rse.equalizer.__spacer__" [style=invis]
+	"Song.tracks_list.rse.equalizer.knobs" [label=knobs]
+	"Song.tracks_list.rse.equalizer" -> "Song.tracks_list.rse.equalizer.knobs"
+	"Song.tracks_list.rse.equalizer.knobs.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.tracks_list.rse.equalizer" -> "Song.tracks_list.rse.equalizer.knobs.__spacer__" [style=invis]
+	"Song.tracks_list.rse.equalizer.knobs_list" [label="list[3]"]
+	"Song.tracks_list.rse.equalizer.knobs" -> "Song.tracks_list.rse.equalizer.knobs_list"
+	"Song.tracks_list.rse.equalizer.knobs_list_spacer" [label="" style=invis width=0.6]
+	"Song.tracks_list.rse.equalizer.knobs_list" -> "Song.tracks_list.rse.equalizer.knobs_list_spacer" [style=invis]
+	"Song.tracks_list.rse.equalizer.gain" [label=gain]
+	"Song.tracks_list.rse.equalizer" -> "Song.tracks_list.rse.equalizer.gain"
+	"Song.tracks_list.rse.equalizer.gain.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.tracks_list.rse.equalizer" -> "Song.tracks_list.rse.equalizer.gain.__spacer__" [style=invis]
+	"Song.tracks_list.rse.humanize" [label=humanize]
+	"Song.tracks_list.rse" -> "Song.tracks_list.rse.humanize"
+	"Song.tracks_list.rse.humanize.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.tracks_list.rse" -> "Song.tracks_list.rse.humanize.__spacer__" [style=invis]
+	"Song.tracks_list.rse.autoAccentuation" [label=autoAccentuation]
+	"Song.tracks_list.rse" -> "Song.tracks_list.rse.autoAccentuation"
+	"Song.tracks_list.rse.autoAccentuation.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.tracks_list.rse" -> "Song.tracks_list.rse.autoAccentuation.__spacer__" [style=invis]
+	"Song.tracks_list.rse.autoAccentuation._value_" [label=_value_]
+	"Song.tracks_list.rse.autoAccentuation" -> "Song.tracks_list.rse.autoAccentuation._value_"
+	"Song.tracks_list.rse.autoAccentuation._value_.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.tracks_list.rse.autoAccentuation" -> "Song.tracks_list.rse.autoAccentuation._value_.__spacer__" [style=invis]
+	"Song.tracks_list.rse.autoAccentuation._name_" [label=_name_]
+	"Song.tracks_list.rse.autoAccentuation" -> "Song.tracks_list.rse.autoAccentuation._name_"
+	"Song.tracks_list.rse.autoAccentuation._name_.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.tracks_list.rse.autoAccentuation" -> "Song.tracks_list.rse.autoAccentuation._name_.__spacer__" [style=invis]
+	"Song.tracks_list.rse.autoAccentuation.__objclass__" [label=__objclass__]
+	"Song.tracks_list.rse.autoAccentuation" -> "Song.tracks_list.rse.autoAccentuation.__objclass__"
+	"Song.tracks_list.rse.autoAccentuation.__objclass__.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.tracks_list.rse.autoAccentuation" -> "Song.tracks_list.rse.autoAccentuation.__objclass__.__spacer__" [style=invis]
+	"Song.masterEffect" [label=masterEffect]
+	Song -> "Song.masterEffect"
+	"Song.masterEffect.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	Song -> "Song.masterEffect.__spacer__" [style=invis]
+	"Song.masterEffect.volume" [label=volume]
+	"Song.masterEffect" -> "Song.masterEffect.volume"
+	"Song.masterEffect.volume.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.masterEffect" -> "Song.masterEffect.volume.__spacer__" [style=invis]
+	"Song.masterEffect.reverb" [label=reverb]
+	"Song.masterEffect" -> "Song.masterEffect.reverb"
+	"Song.masterEffect.reverb.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.masterEffect" -> "Song.masterEffect.reverb.__spacer__" [style=invis]
+	"Song.masterEffect.equalizer" [label=equalizer]
+	"Song.masterEffect" -> "Song.masterEffect.equalizer"
+	"Song.masterEffect.equalizer.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.masterEffect" -> "Song.masterEffect.equalizer.__spacer__" [style=invis]
+	"Song.masterEffect.equalizer.knobs" [label=knobs]
+	"Song.masterEffect.equalizer" -> "Song.masterEffect.equalizer.knobs"
+	"Song.masterEffect.equalizer.knobs.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.masterEffect.equalizer" -> "Song.masterEffect.equalizer.knobs.__spacer__" [style=invis]
+	"Song.masterEffect.equalizer.knobs_list" [label="list[10]"]
+	"Song.masterEffect.equalizer.knobs" -> "Song.masterEffect.equalizer.knobs_list"
+	"Song.masterEffect.equalizer.knobs_list_spacer" [label="" style=invis width=0.6]
+	"Song.masterEffect.equalizer.knobs_list" -> "Song.masterEffect.equalizer.knobs_list_spacer" [style=invis]
+	"Song.masterEffect.equalizer.gain" [label=gain]
+	"Song.masterEffect.equalizer" -> "Song.masterEffect.equalizer.gain"
+	"Song.masterEffect.equalizer.gain.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	"Song.masterEffect.equalizer" -> "Song.masterEffect.equalizer.gain.__spacer__" [style=invis]
+	"Song._currentRepeatGroup" [label=_currentRepeatGroup]
+	Song -> "Song._currentRepeatGroup"
+	"Song._currentRepeatGroup.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	Song -> "Song._currentRepeatGroup.__spacer__" [style=invis]
+	"Song.version" [label=version]
+	Song -> "Song.version"
+	"Song.version.__spacer__" [label="" height=0.01 style=invis width=0.6]
+	Song -> "Song.version.__spacer__" [style=invis]
+}

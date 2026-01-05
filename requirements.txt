@@ -1,0 +1,2 @@
+music21==9.9.1
+pyguitarpro==0.10.1
