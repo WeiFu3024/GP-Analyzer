@@ -6,16 +6,19 @@ if __name__ == "__main__":
     if len(sys.argv) < 2:
         print("Usage: python main.py <gp_file>")
         sys.exit(1)
+    
     gp_file = sys.argv[1]
+    print(f"Parsing {gp_file}...")
     gp_data = guitarpro.parse(gp_file)
     simple_tab = SimpleScore(gp_data, debug=False, use_ks=True)
+
+    print(f"Generating simple score...")
     all_content, all_keys = simple_tab.generate_simple_score()
     track_instruments = [track.channel.instrument for track in simple_tab.guitar_tracks]
     track_names = [track.name for track in simple_tab.guitar_tracks]
+
     # export text
-    text_score = content_to_text(all_content, all_keys, track_names=track_names)
-    with open(gp_file.replace('.gp5', '.txt'),'w',encoding='utf-8') as f:
-        f.write(text_score)
+    text_score = content_to_text(all_content, all_keys, track_names=track_names, output_filename=gp_file.replace('.gp5', '.txt'))
 
     # export musicxml
     # Set use_relative_chord=True to use relative chord names (e.g., I, ii, V7)

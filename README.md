@@ -1,5 +1,9 @@
 # GP Analyzer
 
+<div align="center">
+  <img src="figs/example_analyzed_output.png" alt="Analyzed Output Example" width="80%">
+</div>
+
 A Guitar Pro file analysis tool for parsing, analyzing, and converting Guitar Pro file formats.
 
 ## Features
@@ -47,6 +51,12 @@ Example:
 python main.py test_files/example.gp5
 ```
 
+**Input Example:**
+
+<div align="center">
+  <img src="figs/example_input.png" alt="Input Example">
+</div>
+
 The program will automatically generate the following files:
 - `<filename>.txt` - Text format output
 - `<filename>.musicxml` - MusicXML format output
@@ -87,17 +97,33 @@ Contains detailed information for each track:
 - Picking direction
 - Note information
 
+<div align="center">
+  <img src="figs/example_txt_output.png" alt="Text Output Example">
+</div>
+
 ### MusicXML Format (.musicxml)
 
 Standard MusicXML format that can be imported into various music software. Supports relative chord names (e.g., I, ii, V7) or absolute chord names (e.g., C, Dm, G7).
+
+<div align="center">
+  <img src="figs/example_musicxml_output.png" alt="MusicXML Output Example">
+</div>
 
 ### Guitar Pro Format (_analyzed.gp5)
 
 Preserves the original Guitar Pro file structure and adds analyzed chord and tonality information.
 
+<div align="center">
+  <img src="figs/example_analyzed_output.png" alt="Analyzed GP5 Output Example">
+</div>
+
 ### Jianpu Format (jianpu.txt)
 
 Outputs in jianpu (numbered musical notation) format, suitable for Chinese music education.
+
+<div align="center">
+  <img src="figs/example_jianpu_output.png" alt="Jianpu Output Example">
+</div>
 
 ## Notes
 

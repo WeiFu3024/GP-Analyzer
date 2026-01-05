@@ -10,7 +10,7 @@ def unit_to_quarter_length(duration_units, measure_units=TIME_RESOLUTION):
     """Convert unit duration to quarter notes"""
     return (duration_units / measure_units) * 4  # 4/4 as base
 
-def content_to_text(all_content, all_keys, track_names=None, time_signature='4/4'):
+def content_to_text(all_content, all_keys, track_names=None, time_signature='4/4', output_filename=None):
     """
     Convert content to text format.
     
@@ -19,6 +19,7 @@ def content_to_text(all_content, all_keys, track_names=None, time_signature='4/4
         all_keys: list of (root, mode) tuples for each measure
         track_names: optional list of track names (default None)
         time_signature: time signature string (default '4/4')
+        output_filename: output filename (default None)
     """
     text_output = []
     
@@ -53,7 +54,12 @@ def content_to_text(all_content, all_keys, track_names=None, time_signature='4/4
         
         text_output.append("")  # empty line between tracks
     
-    return '\n'.join(text_output)
+    if output_filename:
+        with open(output_filename, 'w', encoding='utf-8') as f:
+            f.write('\n'.join(text_output))
+        print(f"Text score exported to {output_filename}")
+    else:
+        return '\n'.join(text_output)
 
 def content_to_musicxml(all_content, all_keys, track_instruments, time_signature='4/4', file_tempo=120, filename='output_strumming.xml', use_relative_chord=False):
     """
@@ -600,6 +606,7 @@ def export_jianpu(jianpu_content, output_filename, measure_per_line=4):
             # Empty line between measure groups
             if group_end < num_measures:
                 f.write('\n')
+    print(f"Jianpu score exported to {output_filename}")
 
 def convert_chord_name_by_beat_symbol(chord_name_seq, beat_symbol_seq):
     for i, (chord_name, beat_symbol) in enumerate(zip(chord_name_seq, beat_symbol_seq)):
@@ -661,19 +668,21 @@ def align_chord_name_and_beat_symbol(chord_name_seq, beat_symbol_seq):
 # ]
 # all_keys = [('C','major'), ('C','major'), ...]
 if __name__ == "__main__":
-    # gp_file = "test_files/Yorushika-Say It. _  言って。-07-31-2025.gp5"
+    gp_file = "test_files/Yorushika-Say It. _  言って。-07-31-2025.gp5"
     # gp_file = "test_files/siinamota-少女A _ Young Girl A-03-23-2025.gp5"
-    gp_file = "test_files/Bobby Helms-Jingle Bell Rock-12-19-2025.gp5"
+    # gp_file = "test_files/Bobby Helms-Jingle Bell Rock-12-19-2025.gp5"
+    print(f"Parsing {gp_file}...")
     gp_data = guitarpro.parse(gp_file)
     simple_tab = SimpleScore(gp_data, debug=False, use_ks=True)
+
+    print(f"Generating simple score...")
     all_content, all_keys = simple_tab.generate_simple_score()
     track_instruments = [track.channel.instrument for track in simple_tab.guitar_tracks]
     track_names = [track.name for track in simple_tab.guitar_tracks]
-    # export text
-    text_score = content_to_text(all_content, all_keys, track_names=track_names)
-    with open(gp_file.replace('.gp5', '.txt'),'w',encoding='utf-8') as f:
-        f.write(text_score)
 
+    # export text
+    text_score = content_to_text(all_content, all_keys, track_names=track_names, output_filename=gp_file.replace('.gp5', '.txt'))
+    
     # export musicxml
     # Set use_relative_chord=True to use relative chord names (e.g., I, ii, V7)
     # Set use_relative_chord=False to use absolute chord names (e.g., C, Dm, G7)
