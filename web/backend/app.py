@@ -10,7 +10,6 @@ import time
 import json
 import queue
 from pathlib import Path
-from typing import Callable
 
 from core.analyze_gp import analyze_gp
 
@@ -37,7 +36,7 @@ app.mount("/static", StaticFiles(directory="web/frontend"), name="static")
 
 @app.get("/")
 async def serve_index():
-    return FileResponse(path=pathlib.Path("web/frontend/index.html"))
+    return FileResponse(path=Path("web/frontend/index.html"))
 
 # ======================
 # 清理過期的 tmp 資料夾
