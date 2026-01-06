@@ -1,6 +1,6 @@
 # recognize tonality of a sequency of notes
 from collections import defaultdict
-from constants import NOTES, KS_PROFILES, SCALE_PRIOR, TONALITIES
+from .constants import NOTES, KS_PROFILES, SCALE_PRIOR, TONALITIES
 
 
 def identify_tonality(notes_with_duration):

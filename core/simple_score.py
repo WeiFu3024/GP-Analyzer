@@ -1,9 +1,7 @@
 import guitarpro
-from constants import *
-from chord_score import score_chord
-from tonality import identify_tonality, identify_tonality_ks
-from collections import defaultdict
-import copy
+from .constants import *
+from .chord_score import score_chord
+from .tonality import identify_tonality, identify_tonality_ks
 
 
 def safe_identify_keys(notes_with_duration, use_ks=True):
@@ -26,7 +24,7 @@ def safe_identify_keys(notes_with_duration, use_ks=True):
 
 
 class SimpleScore:
-    def __init__(self, gp_data, debug=False, use_ks=True): # gp_data is a GuitarPro data structure
+    def __init__(self, gp_data, debug=False, use_ks=True, progress_callback=None): # gp_data is a GuitarPro data structure
         self.gp_data = gp_data
         self.title = gp_data.title
         self.artist = gp_data.artist
@@ -34,13 +32,18 @@ class SimpleScore:
         self.tempo_name = gp_data.tempoName
         self.debug = debug
         self.use_ks = use_ks
+        self.progress_callback = progress_callback
         # extract guitar track
         self.guitar_tracks = []
         for track in self.gp_data.tracks:
             if track.channel.instrument in range(GUITAR_MIDI_INSTRUMENT[0], GUITAR_MIDI_INSTRUMENT[1] + 1):
                 self.guitar_tracks.append(track)
         
-        print(f"Found {len(self.guitar_tracks)} guitar tracks")
+        message = f"Found {len(self.guitar_tracks)} guitar tracks"
+        if self.progress_callback:
+            self.progress_callback(message)
+        else:
+            print(message)
         if len(self.guitar_tracks) == 0:
             raise ValueError("No guitar track found in the file")
 

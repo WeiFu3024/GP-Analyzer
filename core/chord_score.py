@@ -1,5 +1,5 @@
 # score function of a predicted chord
-from constants import CHORD_SHAPES
+from .constants import CHORD_SHAPES
 
 interval_scores = {
   0: (2, 'unison', '0'),

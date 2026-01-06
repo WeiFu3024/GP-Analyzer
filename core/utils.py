@@ -1,5 +1,5 @@
-from chord_score import score_chord
-from constants import NOTES, STRING_TUNINGS
+from .chord_score import score_chord
+from .constants import NOTES, STRING_TUNINGS
 
 def pos_to_note(string_idx, fret, tuning='standard'):
     '''

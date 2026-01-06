@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>GP Analyzer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1>Guitar Pro Analyzer</h1>
+
+  <div class="container">
+    <div class="file-input-wrapper">
+      <input type="file" id="fileInput" accept=".gp5" />
+    </div>
+    <div class="button-wrapper">
+      <button id="analyzeBtn">Analyze</button>
+    </div>
+
+    <div id="status"></div>
+
+    <div id="results" class="hidden">
+      <h2>Results</h2>
+      <ul id="downloadList"></ul>
+    </div>
+  </div>
+
+  <div id="progress"></div>
+
+  <script src="main.js"></script>
+</body>
+</html>

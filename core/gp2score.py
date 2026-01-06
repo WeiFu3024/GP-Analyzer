@@ -1,7 +1,7 @@
 from music21 import stream, note, chord, meter, metadata, key, tempo, harmony, roman
 from music21.articulations import UpBow, DownBow
-from constants import TICK_PER_QUARTER_NOTE, TIME_RESOLUTION, RELATIVE_NOTES, GUITAR_MIDI_INSTRUMENT, NOTES, JIANPU_BEAT_SYMBOLS
-from simple_score import SimpleScore
+from .constants import TICK_PER_QUARTER_NOTE, TIME_RESOLUTION, RELATIVE_NOTES, GUITAR_MIDI_INSTRUMENT, NOTES, JIANPU_BEAT_SYMBOLS
+from .simple_score import SimpleScore
 import guitarpro
 from guitarpro.models import BeatStrokeDirection
 
@@ -61,7 +61,7 @@ def content_to_text(all_content, all_keys, track_names=None, time_signature='4/4
     else:
         return '\n'.join(text_output)
 
-def content_to_musicxml(all_content, all_keys, track_instruments, time_signature='4/4', file_tempo=120, filename='output_strumming.xml', use_relative_chord=False):
+def content_to_musicxml(all_content, all_keys, track_instruments, time_signature='4/4', file_tempo=120, filename='output_strumming.xml', use_relative_chord=False, title='Generated Guitar Score by GP2Score', composer='GP2Score'):
     """
     Convert content to MusicXML format.
     
@@ -76,8 +76,8 @@ def content_to_musicxml(all_content, all_keys, track_instruments, time_signature
     """
     s = stream.Score()
     s.insert(0, metadata.Metadata())
-    s.metadata.title = 'Generated Guitar Score by GP2Score'
-    s.metadata.composer = 'GP2Score'
+    s.metadata.title = title
+    s.metadata.composer = composer
     
     # Track whether tempo has been set (only set once in the first track's first measure)
     tempo_set = False
@@ -208,7 +208,7 @@ def content_to_musicxml(all_content, all_keys, track_instruments, time_signature
         s.append(t)
 
     s.write('musicxml', fp=filename)
-    print(f"MusicXML written to {filename}")
+    print(f"MusicXML score exported to {filename}")
 
 def duration_to_units(duration, is_dotted=False):
         base_duration = TIME_RESOLUTION // duration if duration > 0 else 1
@@ -341,7 +341,7 @@ def content_to_gp(all_content, all_keys, track_instruments, gp_data, output_file
                         beat.effect.pickStroke = BeatStrokeDirection.down
 
     guitarpro.write(gp_data, output_filename)
-    print(f"Annotated GP file written to {output_filename}")
+    print(f"Annotated GP file exported to {output_filename}")
 
 def content_to_jianpu(all_content, all_keys, track_instruments, output_filename):
     '''
@@ -384,6 +384,7 @@ def content_to_jianpu(all_content, all_keys, track_instruments, output_filename)
     
     # Export to file
     export_jianpu(jianpu_content, output_filename)
+    print(f"Jianpu score exported to {output_filename}")
     
     return jianpu_content
 
@@ -606,7 +607,6 @@ def export_jianpu(jianpu_content, output_filename, measure_per_line=4):
             # Empty line between measure groups
             if group_end < num_measures:
                 f.write('\n')
-    print(f"Jianpu score exported to {output_filename}")
 
 def convert_chord_name_by_beat_symbol(chord_name_seq, beat_symbol_seq):
     for i, (chord_name, beat_symbol) in enumerate(zip(chord_name_seq, beat_symbol_seq)):
@@ -686,7 +686,7 @@ if __name__ == "__main__":
     # export musicxml
     # Set use_relative_chord=True to use relative chord names (e.g., I, ii, V7)
     # Set use_relative_chord=False to use absolute chord names (e.g., C, Dm, G7)
-    content_to_musicxml(all_content, all_keys, track_instruments, file_tempo=simple_tab.tempo, filename=gp_file.replace('.gp5', '.musicxml'), use_relative_chord=True)
+    content_to_musicxml(all_content, all_keys, track_instruments, file_tempo=simple_tab.tempo, filename=gp_file.replace('.gp5', '.musicxml'), use_relative_chord=True, title=simple_tab.title, composer=simple_tab.artist)
     
     # export gp file with analyzed information
     output_gp_file = gp_file.replace('.gp5', '_analyzed.gp5')

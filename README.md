@@ -42,13 +42,13 @@ pip install -r requirements.txt
 Run the main program and specify a Guitar Pro file:
 
 ```bash
-python main.py <gp_file>
+python main.py <gp_file> <output_directory>
 ```
 
 Example:
 
 ```bash
-python main.py test_files/example.gp5
+python main.py test_files/example.gp5 test_output
 ```
 
 **Input Example:**
@@ -68,19 +68,19 @@ The program will automatically generate the following files:
 Use the visualization tool to view Guitar Pro files as ASCII text tablature:
 
 ```bash
-python visualize_gp_file.py <gp_file>
+python core/visualize_gp_file.py <gp_file>
 ```
 
 ## Project Structure
 
 - `main.py` - Main program entry point
-- `gp2score.py` - Format conversion module (text, MusicXML, GP5, jianpu)
-- `simple_score.py` - Core simplified score processing class
-- `tonality.py` - Tonality identification module
-- `chord_score.py` - Chord analysis module
-- `constants.py` - Constant definitions
-- `utils.py` - Utility functions
-- `visualize_gp_file.py` - Visualization tool
+- `core/gp2score.py` - Format conversion module (text, MusicXML, GP5, jianpu)
+- `core/simple_score.py` - Core simplified score processing class
+- `core/tonality.py` - Tonality identification module
+- `core/chord_score.py` - Chord analysis module
+- `core/constants.py` - Constant definitions
+- `core/utils.py` - Utility functions
+- `core/visualize_gp_file.py` - Visualization tool
 
 ## Dependencies
 
@@ -133,4 +133,5 @@ Outputs in jianpu (numbered musical notation) format, suitable for Chinese music
 <!-- 
 ## License
 
-Please refer to the project license file. -->
+Please refer to the project license file. 
+-->
