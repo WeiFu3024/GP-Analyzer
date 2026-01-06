@@ -1,6 +1,7 @@
 from fastapi import FastAPI, UploadFile, File, HTTPException
 from fastapi.responses import FileResponse, StreamingResponse
 from fastapi.middleware.cors import CORSMiddleware
+from fastapi.staticfiles import StaticFiles
 import uuid
 import os
 import shutil
@@ -31,24 +32,26 @@ app.add_middleware(
     allow_headers=["*"],
 )
 
+# 假設你的 HTML / JS / CSS 在 web/frontend
+app.mount("/static", StaticFiles(directory="web/frontend"), name="static")
+
+@app.get("/")
+async def serve_index():
+    return FileResponse(path=pathlib.Path("web/frontend/index.html"))
+
 # ======================
 # 清理過期的 tmp 資料夾
 # ======================
 
 async def cleanup_tmp_folder():
-    base_path = Path(BASE_TMP)
+    base_path = Path("tmp/gp_analyzer")
+    base_path.mkdir(parents=True, exist_ok=True)  # 確保目錄存在
     while True:
-        now = time.time()
         for job_dir in base_path.iterdir():
             if job_dir.is_dir():
-                # 拿到資料夾最後修改時間
-                last_modified = job_dir.stat().st_mtime
-                if now - last_modified > JOB_TTL:
-                    try:
-                        shutil.rmtree(job_dir)
-                        print(f"Cleanup: removed {job_dir}")
-                    except Exception as e:
-                        print(f"Cleanup failed for {job_dir}: {e}")
+                # 如果最後修改時間超過 TTL，刪掉
+                if time.time() - job_dir.stat().st_mtime > JOB_TTL:
+                    shutil.rmtree(job_dir)
         await asyncio.sleep(CLEANUP_INTERVAL)
 
 # 啟動時啟動 background task
