@@ -31,12 +31,15 @@ app.add_middleware(
     allow_headers=["*"],
 )
 
-# 假設你的 HTML / JS / CSS 在 web/frontend
-app.mount("/static", StaticFiles(directory="web/frontend"), name="static")
+BASE_DIR = Path(__file__).resolve().parent  # backend 的目錄
+FRONTEND_STATIC = BASE_DIR.parent / "frontend" / "static"
+FRONTEND_INDEX = BASE_DIR.parent / "frontend" / "index.html"
+
+app.mount("/static", StaticFiles(directory=FRONTEND_STATIC), name="static")
 
 @app.get("/")
 async def serve_index():
-    return FileResponse(path=Path("web/frontend/index.html"))
+    return FileResponse(FRONTEND_INDEX)
 
 # ======================
 # 清理過期的 tmp 資料夾
