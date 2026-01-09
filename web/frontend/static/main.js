@@ -1,5 +1,3 @@
-const API_BASE = "http://localhost:8000"; // deploy 後改成你的 backend URL
-
 const fileInput = document.getElementById("fileInput");
 const analyzeBtn = document.getElementById("analyzeBtn");
 const statusDiv = document.getElementById("status");
@@ -14,6 +12,7 @@ analyzeBtn.onclick = async () => {
   }
 
   const file = fileInput.files[0];
+
   statusDiv.innerText = "Uploading & analyzing...";
   progressDiv.innerHTML = "";
   resultsDiv.classList.add("hidden");
@@ -23,7 +22,7 @@ analyzeBtn.onclick = async () => {
   formData.append("file", file);
 
   try {
-    const res = await fetch(`${API_BASE}/analyze`, {
+    const res = await fetch("/analyze", {
       method: "POST",
       body: formData,
     });
@@ -32,9 +31,9 @@ analyzeBtn.onclick = async () => {
       throw new Error(await res.text());
     }
 
-    // Handle Server-Sent Events
+    // ===== SSE handling =====
     const reader = res.body.getReader();
-    const decoder = new TextDecoder();
+    const decoder = new TextDecoder("utf-8");
     let buffer = "";
 
     while (true) {
@@ -42,55 +41,56 @@ analyzeBtn.onclick = async () => {
       if (done) break;
 
       buffer += decoder.decode(value, { stream: true });
-      
-      // SSE format: "data: {json}\n\n" - events are separated by double newlines
+
+      // SSE events separated by blank line
       const events = buffer.split("\n\n");
-      // Keep the last incomplete event in buffer
       buffer = events.pop() || "";
 
       for (const event of events) {
         if (!event.trim()) continue;
-        
-        // Find data line
+
         const lines = event.split("\n");
         for (const line of lines) {
-          if (line.startsWith("data: ")) {
-            try {
-              const jsonStr = line.slice(6).trim();
-              if (!jsonStr) continue;
-              
-              const data = JSON.parse(jsonStr);
-              
-              if (data.type === "progress") {
-                // Add progress message
-                const p = document.createElement("p");
-                p.textContent = data.message;
-                progressDiv.appendChild(p);
-              } else if (data.type === "clear") {
-                // Clear progress messages
-                progressDiv.innerHTML = "";
-              } else if (data.type === "complete") {
-                // Show completion message
-                statusDiv.innerText = data.message;
-                
-                // Show download links
-                for (const [key, url] of Object.entries(data.downloads)) {
-                  const li = document.createElement("li");
-                  const a = document.createElement("a");
-                  a.href = `${API_BASE}${url}`;
-                  a.innerText = `Download ${key}`;
-                  a.target = "_blank";
-                  li.appendChild(a);
-                  downloadList.appendChild(li);
-                }
-                
-                resultsDiv.classList.remove("hidden");
-              } else if (data.type === "error") {
-                statusDiv.innerText = "Error: " + data.message;
-              }
-            } catch (e) {
-              console.error("Failed to parse SSE data:", e, "Raw line:", line);
+          if (!line.startsWith("data:")) continue;
+
+          try {
+            const jsonStr = line.replace("data:", "").trim();
+            if (!jsonStr) continue;
+
+            const data = JSON.parse(jsonStr);
+
+            if (data.type === "progress") {
+              const p = document.createElement("p");
+              p.textContent = data.message;
+              progressDiv.appendChild(p);
             }
+
+            else if (data.type === "clear") {
+              progressDiv.innerHTML = "";
+            }
+
+            else if (data.type === "complete") {
+              statusDiv.innerText = data.message;
+
+              for (const [key, url] of Object.entries(data.downloads)) {
+                const li = document.createElement("li");
+                const a = document.createElement("a");
+                a.href = url;               // ← 相對路徑，關鍵
+                a.innerText = `Download ${key}`;
+                a.target = "_blank";
+                li.appendChild(a);
+                downloadList.appendChild(li);
+              }
+
+              resultsDiv.classList.remove("hidden");
+            }
+
+            else if (data.type === "error") {
+              statusDiv.innerText = "Error: " + data.message;
+            }
+
+          } catch (e) {
+            console.error("SSE parse error:", e, line);
           }
         }
       }
